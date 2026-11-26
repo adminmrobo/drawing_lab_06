@@ -10,7 +10,7 @@ from content_c import P7, P8
 from content_make import MAKE
 from content_drill import DRILL
 from make_requests import PROMPTS, CONV_OF, ATTACH_OF
-from img_notes import ALT, DRILL_RES
+from img_notes import ALT, DRILL_RES, MAKE_RES
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VER = "v1.0"
@@ -351,7 +351,7 @@ def make_section(P):
 <div class="pair"><div class="promptbox"><b>A — 이 페이지 그림을 실제로 만든 프롬프트</b><p class="hint">첨부: {E(att)}</p><pre>{E(A)}</pre><button type="button" class="btn copy">복사하기</button></div>
 <div>{art(t['key'], alt, ar, "A 결과 — Genspark로 만든 그림")}</div></div>
 <div class="pair"><div class="promptbox"><b>{E(t['b_title'])}</b><p class="hint">첨부: {E(att)} · 새 대화에서</p><pre>{E(B)}</pre><button type="button" class="btn copy">복사하기</button></div><div>{art(t['b_key'], balt, ar, "B 결과")}</div></div>
-<h4>결과에서 확인할 것</h4><ol>{chk}</ol>{resbox(t.get('res'))}{tip}</div>"""
+<h4>결과에서 확인할 것</h4><ol>{chk}</ol>{resbox(MAKE_RES.get(t['key'], t.get('res')))}{tip}</div>"""
     return out + "</div></section>"
 
 def drill_section(P):
@@ -359,7 +359,7 @@ def drill_section(P):
     if not ds:
         return ""
     out = f"""<section class="room" id="drill"><div class="wrap"><div class="roomno">{P['no']}부 · 연습 과제</div><h2>프롬프트 연습 과제</h2>
-<div class="box"><p>이 부의 원리를 내 손으로 프롬프트에 옮겨 보는 과제 세 개입니다. 과제마다 <b>목표 → 순서 → 넣을 프롬프트 → 확인할 것 → 예상 결과 → 자주 생기는 문제</b> 순서로 적었습니다. 예상 결과 그림은 아래 프롬프트로 만든 그림입니다(아직 받지 않은 그림은 '그림 준비 중'). 결과는 매번 조금씩 다르니, 그림이 똑같지 않아도 '확인할 것'이 맞으면 성공입니다.</p></div>"""
+<div class="box"><p>이 부의 원리를 내 손으로 프롬프트에 옮겨 보는 과제 세 개입니다. 과제마다 <b>목표 → 순서 → 넣을 프롬프트 → 확인할 것 → 예상 결과 → 자주 생기는 문제</b> 순서로 적었습니다. 예상 결과 그림은 아래 프롬프트로 Genspark에서 실제로 만든 그림이며, 요청과 다르게 나온 곳은 '실제 결과'에 그대로 적었습니다. 결과는 매번 조금씩 다르니, 그림이 똑같지 않아도 '확인할 것'이 맞으면 성공입니다.</p></div>"""
     for i, d in enumerate(ds, 1):
         steps = "".join(f"<li>{E(x)}</li>" for x in d["steps"])
         prs = ""
@@ -483,7 +483,7 @@ def build_index():
 <section id="source"><div class="wrap"><h2>원리와 출처</h2>
 <p>사용자가 제공한 표정 작법서 3장 응용편 「表情のバリエーション」(p.95~134)의 페이지 이미지에서 원리만 가져왔습니다. 복합 표정을 기본 감정의 조합으로 보고, 눈썹·눈·입과 홍조·땀·눈물 같은 기호로 읽는다는 원리입니다. 책의 그림·문장·도식·구성 순서는 옮기지 않았고, 연구실 캐릭터와 직접 움직이는 실험으로 새로 구성했습니다. 책에 나오는 어린 인물과 교복 예시는 쓰지 않았고 모든 예시를 성인으로 바꿨습니다. 배틀 장면은 무기·피·상처 없이 연구실 연극과 실험 소동으로 바꿨고, 술자리 표정은 '모임에서 한잔한 얼굴' 정도로만 다룹니다.</p>
 <p>기본 감정 여섯과 얼굴 근육 단위는 Ekman·Friesen(1978)과 Ekman(1992), 두 감정의 조합으로 복합 감정을 설명하는 감정 바퀴는 Plutchik(1980), 화가를 위한 표정 해부는 Faigin(1990), 과장과 연기는 Thomas·Johnston(1981)을 참고해 쉽게 풀었습니다. 부분 수정과 캐릭터 일관성은 확산 모델 연구(Rombach 외 2022, Lugmayr 외 2022, Ruiz 외 2023)를 바탕으로 했습니다.</p>
-<p>실험 얼굴은 모두 페이지 안에서 직접 계산해 그립니다. 그림(표지는 픽셀풍, 본문·실습·연습·실패 그림은 애니풍·반실사)은 Genspark로 만들며, 요청문은 저장소 <code>docs/image_requests/</code>에 있습니다. 그림이 들어오면 요청과 다르게 나온 곳을 그림 설명과 '실제 결과'에 있는 그대로 적습니다.</p></div></section>
+<p>실험 얼굴은 모두 페이지 안에서 직접 계산해 그립니다. 그림 138장(표지 10장은 픽셀풍, 본문 28·실습 A·B 42·연습 42·실패와 고친 그림 16장은 애니풍·반실사·실사풍)은 Genspark로 만들었습니다(2026-11-27). 요청과 다르게 나온 곳 — 빗금 홍조 선이 거의 그려지지 않은 것, 실사 요청이 반실사로 나온 것, 쓰러진 얼굴이 만화식 '><' 눈으로 나온 것, 'no bottles'를 적었는데도 배경에 술병이 나온 것 등 — 은 그림 설명과 '실제 결과'에 있는 그대로 적었습니다. 의도적 실패 8종은 모두 재현됐고, 고치는 조각을 넣은 그림 8장은 모두 고쳐졌습니다. 요청문은 저장소 <code>docs/image_requests/</code>에 있습니다.</p></div></section>
 """
     s += kg_block("index", [P["file"] for P in PARTS] + ["practice/index.html", "practice/sheet.html"])
     s += footer()
