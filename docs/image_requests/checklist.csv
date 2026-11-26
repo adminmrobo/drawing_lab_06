@@ -1,0 +1,139 @@
+저장 이름,페이지,쓰는 곳,화풍,요청문 파일,그림 설명
+cover_index.webp,index.html,목차 표지,pixel,C01_covers_A,연구실 큰 표정 거울 앞에서 여러 표정을 지어 보는 연구원들 — 픽셀풍 표지
+cover_01.webp,01_parts.html,1부 표지,pixel,C01_covers_A,연구실 큰 거울 앞 · 표정 카드를 고르는 모아와 눈썹을 재는 초파리 — 픽셀풍 표지
+cover_02.webp,02_love.html,2부 표지,pixel,C01_covers_A,연구실 창가 · 고마움을 전하려는 하루와 표정 카드를 넘기는 초파리 — 픽셀풍 표지
+cover_03.webp,03_trust.html,3부 표지,pixel,C01_covers_A,연구실 발표 무대 뒤 · 원고를 쥔 시아와 눈썹 곡선을 재는 초파리 — 픽셀풍 표지
+cover_04.webp,04_unease.html,4부 표지,pixel,C01_covers_A,연구실 냉장고 앞 · 빈 푸딩 접시를 든 박사와 돋보기를 든 초파리 — 픽셀풍 표지
+cover_05.webp,05_body.html,5부 표지,pixel,C01_covers_B,"연구실의 하루 · 하품하는 하루, 땀 흘리는 시아, 목도리를 두른 모아, 도시락을 든 박사 — 픽셀풍 표지"
+cover_06.webp,06_drama.html,6부 표지,pixel,C01_covers_B,연구실 연극 「초파리 왕국」 무대 · 종이 방패를 든 기사 하루와 반짝이 지팡이를 든 마법사 시아 — 픽셀풍 표지
+cover_07.webp,07_ai_faces.html,7부 표지,pixel,C01_covers_B,"연구실 모니터 앞 · 표정 시트를 만드는 하루와 시아, 거울 앞의 모아 — 픽셀풍 표지"
+cover_08.webp,08_failure_lab.html,8부 표지,pixel,C01_covers_B,연구실 진단 책상 · 실패작 더미 앞의 주판봇과 점검표를 든 초파리 — 픽셀풍 표지
+cover_09.webp,practice/index.html,9부 표지,pixel,C01_covers_B,연구실 거울 책상 · 실전 연습장 — 픽셀풍 표지
+s1_1_parts.webp,01_parts.html,1부 1단계,anime,P1_1_steps,"모아의 같은 얼굴 세 장 — 입은 모두 같은 미소이고, 눈썹만 왼쪽부터 올림·보통·내림으로 바뀌어 기쁨·평온·자신감으로 달리 보이는 그림"
+s1_2_mix.webp,01_parts.html,1부 2단계,anime,P1_1_steps,"모아의 얼굴 세 장 — 왼쪽은 깜짝 놀란 얼굴, 오른쪽은 활짝 웃는 얼굴, 가운데는 두 얼굴을 반씩 섞어 눈은 크고 입꼬리는 살짝 올라간 철렁한 얼굴"
+s1_3_brow.webp,01_parts.html,1부 3단계,anime,P1_1_steps,"모아의 얼굴 세 장, 눈과 입은 같고 눈썹만 다름 — 왼쪽 八자 눈썹의 걱정, 가운데 평평한 눈썹의 평온, 오른쪽 치켜뜬 눈썹의 결의"
+s1_4_marks.webp,01_parts.html,1부 4단계,anime,P1_1_steps,"모아의 쑥스러운 얼굴 세 장 — 같은 얼굴에 홍조 빗금이 왼쪽 없음, 가운데 2줄, 오른쪽 6줄로 늘어나며 점점 더 부끄럽게 보이는 그림"
+m1_1a.webp,01_parts.html,1부 직접 만들기 1 A,anime,P1_2_make,모아의 상반신 — 작은 미소에 눈썹 안쪽을 내리고 바깥쪽을 올려 자신만만해 보이는 얼굴
+m1_1b.webp,01_parts.html,1부 직접 만들기 1 B,anime,P1_2_make,모아의 상반신 — '자신감' 낱말만 넣어 만든 얼굴(눈썹 지시 없음)
+m1_2a.webp,01_parts.html,1부 직접 만들기 2 A,anime,P1_2_make,"모아의 상반신 — 눈썹이 올라가고 눈이 크게 뜨였지만 입꼬리가 살짝 올라간, 볼이 붉은 철렁한 얼굴"
+m1_2b.webp,01_parts.html,1부 직접 만들기 2 B,anime,P1_2_make,모아의 상반신 — '놀람' 한 낱말로 만든 얼굴
+m1_3a.webp,01_parts.html,1부 직접 만들기 3 A,anime,P1_2_make,모아의 상반신 — 시선을 피하며 볼에만 짧은 빗금 홍조 네 줄이 있는 부끄러운 얼굴
+m1_3b.webp,01_parts.html,1부 직접 만들기 3 B,anime,P1_2_make,모아의 상반신 — 같은 표정인데 얼굴 전체가 붉게 칠해진 그림
+d1_1a.webp,01_parts.html,1부 연습 1 a,anime,P1_3_drill,"모아의 무표정 상반신 — 눈썹 수평, 보통으로 뜬 눈, 다문 입, 기호 없음"
+d1_1b.webp,01_parts.html,1부 연습 1 b,anime,P1_3_drill,"모아의 놀란 상반신 — 눈썹 높이 올림, 크게 뜬 눈과 작아진 검은자, 동그랗게 벌린 입"
+d1_2a.webp,01_parts.html,1부 연습 2 a,anime,P1_3_drill,"모아의 상반신 — 八자 눈썹에 젖은 눈, 입꼬리가 거의 수평인 애틋한 얼굴"
+d1_2b.webp,01_parts.html,1부 연습 2 b,anime,P1_3_drill,"모아의 상반신 — 눈썹이 살짝 八자이고 입꼬리가 올라간, 웃음이 더 많은 애틋한 얼굴"
+d1_3a.webp,01_parts.html,1부 연습 3 a,anime,P1_3_drill,"모아의 상반신 — 눈썹 안쪽이 올라간 八자 눈썹, 눈과 입은 평온"
+d1_3b.webp,01_parts.html,1부 연습 3 b,anime,P1_3_drill,"모아의 상반신 — 눈썹 안쪽이 내려간 치켜뜬 눈썹, 눈과 입은 a와 같음"
+s2_1_doki.webp,02_love.html,2부 1단계,anime,P2_1_steps,"하루의 상반신 두 장 — 왼쪽은 상대를 바라보며 부드럽게 웃는 두근거림, 오른쪽은 눈을 크게 뜨고 입을 작게 벌린 채 볼이 붉어진 철렁함"
+s2_2_tears.webp,02_love.html,2부 2단계,anime,P2_1_steps,"하루의 얼굴 세 장, 모두 눈물 한 방울 — 왼쪽 八자 눈썹과 처진 입의 슬픔, 가운데 八자 눈썹에 입을 거의 다문 애틋함, 오른쪽 웃는 눈과 올라간 입꼬리의 기뻐 울기"
+s2_3_shy.webp,02_love.html,2부 3단계,anime,P2_1_steps,"하루의 얼굴 세 장, 쑥스러움의 세기 약·중·강 — 왼쪽 살짝 눈을 피하는 미소, 가운데 빗금 홍조와 물결 입, 오른쪽 거의 옆을 보며 얼굴이 붉고 땀 한 방울"
+s2_4_pout.webp,02_love.html,2부 4단계,anime,P2_1_steps,"하루의 얼굴 두 장 — 왼쪽은 고개를 살짝 돌려 곁눈질하며 볼을 부풀린 토라진 얼굴, 오른쪽은 정면을 노려보며 미간을 찌푸린 화난 얼굴"
+m2_1a.webp,02_love.html,2부 직접 만들기 1 A,anime,P2_2_make,하루의 상반신 — 눈을 크게 뜨고 입을 작게 벌렸지만 볼이 붉고 빗금이 있는 철렁한 얼굴
+m2_1b.webp,02_love.html,2부 직접 만들기 1 B,anime,P2_2_make,하루의 상반신 — 같은 놀란 얼굴에 홍조가 없는 그림
+m2_2a.webp,02_love.html,2부 직접 만들기 2 A,anime,P2_2_make,"하루의 상반신 — 八자 눈썹에 젖은 눈, 눈물 한 방울, 거의 다문 입의 애틋한 얼굴"
+m2_2b.webp,02_love.html,2부 직접 만들기 2 B,anime,P2_2_make,하루의 상반신 — 같은 눈물에 입꼬리를 크게 내리고 벌린 슬픈 얼굴
+m2_3a.webp,02_love.html,2부 직접 만들기 3 A,anime,P2_2_make,"하루의 상반신 — 고개를 살짝 돌려 곁눈질하며 볼을 부풀리고 입을 삐죽 내민, 볼이 조금 붉은 토라진 얼굴"
+m2_3b.webp,02_love.html,2부 직접 만들기 3 B,anime,P2_2_make,하루의 상반신 — 같은 눈썹으로 정면을 노려보는 얼굴
+d2_1a.webp,02_love.html,2부 연습 1 a,anime,P2_3_drill,"하루의 상반신 — 상대를 바라보며 부드럽게 웃는 두근거림, 빗금 홍조 세 줄"
+d2_1b.webp,02_love.html,2부 연습 1 b,anime,P2_3_drill,하루의 상반신 — 같은 미소와 홍조로 시선만 옆으로 살짝 피한 두근거림
+d2_2a.webp,02_love.html,2부 연습 2 a,anime,P2_3_drill,"하루의 상반신 — 살짝 시선을 피하며 웃는 쑥스러움, 빗금 홍조 두 줄"
+d2_2b.webp,02_love.html,2부 연습 2 b,anime,P2_3_drill,하루의 상반신 — 거의 옆을 보며 입이 물결치고 얼굴이 붉고 땀 한 방울인 부끄러움
+d2_3a.webp,02_love.html,2부 연습 3 a,anime,P2_3_drill,하루의 상반신 — 눈을 웃는 모양으로 감고 입꼬리가 올라간 채 눈꼬리에 눈물이 맺힌 얼굴
+d2_3b.webp,02_love.html,2부 연습 3 b,anime,P2_3_drill,하루의 상반신 — 감격해 한 손으로 입을 가리고 웃는 눈에 눈물이 맺힌 얼굴
+s3_1_smile.webp,03_trust.html,3부 1단계,anime,P3_1_steps,"시아의 얼굴 두 장, 입꼬리는 같음 — 왼쪽은 눈가가 평평해 무표정에 가까운 얼굴, 오른쪽은 아래 눈꺼풀이 둥글게 올라간 잔잔한 믿음의 미소"
+s3_2_sparkle.webp,03_trust.html,3부 2단계,anime,P3_1_steps,"시아의 얼굴 두 장, 같은 크기로 뜬 눈 — 왼쪽은 큰 검은자에 하이라이트 세 개가 반짝이는 설렘, 오른쪽은 작은 검은자로 흰자가 많이 보여 당황한 눈"
+s3_3_serious.webp,03_trust.html,3부 3단계,anime,P3_1_steps,"시아의 얼굴 두 장 — 왼쪽은 눈썹 안쪽만 내리고 정면을 보는 맑은 진지함, 오른쪽은 미간에 주름이 잡힌 화난 얼굴"
+s3_4_confident.webp,03_trust.html,3부 4단계,anime,P3_1_steps,"시아의 얼굴 두 장, 입은 같은 자신만만한 웃음 — 왼쪽은 눈썹을 내리고 눈을 덜 웃는 자신감, 오른쪽은 미간 주름과 이마의 땀이 낀 허세"
+m3_1a.webp,03_trust.html,3부 직접 만들기 1 A,anime,P3_2_make,시아의 상반신 — 아래 눈꺼풀이 둥글게 올라가고 입꼬리가 살짝 올라간 잔잔한 믿음의 미소
+m3_1b.webp,03_trust.html,3부 직접 만들기 1 B,anime,P3_2_make,시아의 상반신 — 입꼬리만 올라가고 눈가가 평평한 얼굴
+m3_2a.webp,03_trust.html,3부 직접 만들기 2 A,anime,P3_2_make,시아의 상반신 — 크게 뜬 눈에 큰 검은자와 하이라이트 세 개가 반짝이고 입꼬리가 올라간 설레는 얼굴
+m3_2b.webp,03_trust.html,3부 직접 만들기 2 B,anime,P3_2_make,시아의 상반신 — 같은 크기로 뜬 눈에 검은자만 작게 그린 그림
+m3_3a.webp,03_trust.html,3부 직접 만들기 3 A,anime,P3_2_make,시아의 상반신 — 이가 보이는 자신만만한 웃음인데 미간에 살짝 주름이 잡히고 관자놀이에 땀 한 방울이 맺힌 허세
+m3_3b.webp,03_trust.html,3부 직접 만들기 3 B,anime,P3_2_make,시아의 상반신 — 같은 웃음에 미간 주름과 땀이 없는 자신감
+d3_1a.webp,03_trust.html,3부 연습 1 a,anime,P3_3_drill,시아의 상반신 — 눈썹 안쪽만 살짝 내리고 정면을 차분히 보는 진지한 얼굴
+d3_1b.webp,03_trust.html,3부 연습 1 b,anime,P3_3_drill,"시아의 상반신 — 눈썹 안쪽을 더 내리고 눈에 힘을 준 결의, 미간은 깨끗함"
+d3_2a.webp,03_trust.html,3부 연습 2 a,anime,P3_3_drill,시아의 상반신 — 고개를 들어 올려다보며 큰 검은자에 하이라이트가 반짝이고 입을 살짝 벌린 동경
+d3_2b.webp,03_trust.html,3부 연습 2 b,anime,P3_3_drill,시아의 상반신 — 두 손을 가슴 앞에 모으고 반짝이는 눈으로 올려다보는 동경
+d3_3a.webp,03_trust.html,3부 연습 3 a,anime,P3_3_drill,시아의 상반신 — 이가 보이게 웃고 눈은 덜 웃으며 정면을 보는 자신감
+d3_3b.webp,03_trust.html,3부 연습 3 b,anime,P3_3_drill,시아의 상반신 — 같은 웃음에 미간이 살짝 잡히고 관자놀이에 땀이 맺힌 허세
+s4_1_think.webp,04_unease.html,4부 1단계,anime,P4_1_steps,"박사의 상반신 두 장 — 왼쪽은 천장을 올려다보며 손가락을 턱에 댄 고민, 오른쪽은 고개를 숙이고 손으로 턱을 괸 채 미간에 힘을 준 고민"
+s4_2_panic.webp,04_unease.html,4부 2단계,anime,P4_1_steps,"박사의 얼굴 두 장 — 왼쪽은 눈썹을 크게 올리고 작은 검은자로 입을 벌린 채 땀 두 방울을 흘리는 당황, 오른쪽은 눈썹과 입이 덜 움직인 조용한 당황에 땀 한 방울"
+s4_3_dodge.webp,04_unease.html,4부 3단계,anime,P4_1_steps,"두 사람이 마주 선 그림 — 왼쪽 박사는 시선을 위 옆으로 피하며 어색하게 웃고 땀을 흘리는 얼버무림, 오른쪽 하루는 한쪽 눈을 가늘게 뜨고 박사를 똑바로 보는 의심"
+s4_4_tilt.webp,04_unease.html,4부 4단계,anime,P4_1_steps,"박사의 얼굴 세 장, 입은 같은 작은 미소 — 왼쪽은 턱을 당기고 한쪽 입꼬리를 올린 꿍꿍이, 가운데는 정면의 잔잔한 미소, 오른쪽은 턱을 들고 내려다보는 깔봄"
+m4_1a.webp,04_unease.html,4부 직접 만들기 1 A,anime,P4_2_make,박사의 상반신 — 눈썹이 안경 위로 크게 올라가고 검은자가 작아지며 입이 벌어진 채 땀 두 방울을 흘리는 당황
+m4_1b.webp,04_unease.html,4부 직접 만들기 1 B,anime,P4_2_make,박사의 상반신 — 눈썹은 평소대로 두고 입만 벌리고 땀을 그린 그림
+m4_2a.webp,04_unease.html,4부 직접 만들기 2 A,anime,P4_2_make,하루의 상반신 — 정면을 똑바로 보며 한쪽 눈을 더 가늘게 뜨고 입을 꾹 다문 의심하는 얼굴
+m4_2b.webp,04_unease.html,4부 직접 만들기 2 B,anime,P4_2_make,하루의 상반신 — 두 눈을 똑같이 반쯤 감은 얼굴
+m4_3a.webp,04_unease.html,4부 직접 만들기 3 A,anime,P4_2_make,박사의 상반신 — 턱을 들고 시선을 아래로 내리며 입꼬리를 살짝 올린 거만한 얼굴(약간 아래에서 본 구도)
+m4_3b.webp,04_unease.html,4부 직접 만들기 3 B,anime,P4_2_make,박사의 상반신 — 같은 작은 미소로 고개를 바르게 든 얼굴
+d4_1a.webp,04_unease.html,4부 연습 1 a,anime,P4_3_drill,박사의 상반신 — 천장을 올려다보며 손가락을 턱에 댄 고민
+d4_1b.webp,04_unease.html,4부 연습 1 b,anime,P4_3_drill,박사의 상반신 — 고개를 숙이고 손으로 턱을 괸 채 미간에 힘을 준 고민
+d4_2a.webp,04_unease.html,4부 연습 2 a,anime,P4_3_drill,박사의 상반신 — 시선을 위 옆으로 피하며 어색하게 웃고 땀 두 방울을 흘리는 얼굴
+d4_2b.webp,04_unease.html,4부 연습 2 b,anime,P4_3_drill,박사의 상반신 — 같은 시선과 웃음에 땀이 없어 능청스러워 보이는 얼굴
+d4_3a.webp,04_unease.html,4부 연습 3 a,anime,P4_3_drill,"하루의 상반신 — 턱을 당기고 눈을 치켜떠 올려다보며 입을 작게 다문, 무언가 바라는 얼굴"
+d4_3b.webp,04_unease.html,4부 연습 3 b,anime,P4_3_drill,하루의 상반신 — 같은 각도로 올려다보며 한쪽 입꼬리와 한쪽 눈썹만 올린 꿍꿍이
+s5_1_sleepy.webp,05_body.html,5부 1단계,anime,P5_1_steps,"하루의 얼굴 세 장 — 왼쪽 조금 나른한 눈, 가운데 위 눈꺼풀이 검은자 위쪽을 덮고 고개가 기운 졸린 눈, 오른쪽 입을 크게 벌리고 눈꼬리에 눈물이 맺힌 하품"
+s5_2_temp.webp,05_body.html,5부 2단계,anime,P5_1_steps,"두 사람 나란히 — 왼쪽 시아는 한여름 볕 아래 입을 조금 벌리고 눈꼬리가 처진 채 땀이 얼굴을 따라 길게 흐르는 더위, 오른쪽 모아는 목도리를 두르고 미간을 모으며 입을 오므린 채 코끝이 붉은 추위"
+s5_3_pain.webp,05_body.html,5부 3단계,anime,P5_1_steps,"박사의 얼굴 두 장 — 왼쪽은 눈 밑 그늘과 반쯤 감긴 눈, 힘없이 벌어진 입에 땀이 맺힌 열이 있는 얼굴, 오른쪽은 눈을 꽉 감고 이를 악물어 미간과 코뿌리에 주름이 잡힌 참는 얼굴"
+s5_4_food.webp,05_body.html,5부 4단계,anime,P5_1_steps,"점심 식탁의 세 사람 — 하루는 눈을 감고 볼이 부푼 채 맛있게 먹고, 시아는 매운 국수에 얼굴 전체를 찡그리며 땀을 흘리고, 모아는 처음 먹는 음식에 아랫입술을 올리고 눈을 찡그린 맛없다는 얼굴"
+m5_1a.webp,05_body.html,5부 직접 만들기 1 A,anime,P5_2_make,하루의 상반신 — 위 눈꺼풀이 무겁게 내려와 검은자 위쪽을 덮고 고개가 기운 졸린 얼굴
+m5_1b.webp,05_body.html,5부 직접 만들기 1 B,anime,P5_2_make,하루의 상반신 — 아래 눈꺼풀이 올라가 눈이 웃는 모양이 된 그림
+m5_2a.webp,05_body.html,5부 직접 만들기 2 A,anime,P5_2_make,모아의 상반신 — 눈 오는 옥상에서 목도리를 두르고 미간을 모으며 입을 오므린 채 코끝과 볼이 붉은 추운 얼굴
+m5_2b.webp,05_body.html,5부 직접 만들기 2 B,anime,P5_2_make,모아의 상반신 — 같은 눈 오는 옥상에서 입을 벌리고 눈꼬리가 처진 채 늘어진 얼굴
+m5_3a.webp,05_body.html,5부 직접 만들기 3 A,anime,P5_2_make,시아의 상반신 — 국수를 한입 먹고 눈을 위로 휜 곡선으로 감은 채 볼이 부풀고 볼이 붉은 맛있어하는 얼굴
+m5_3b.webp,05_body.html,5부 직접 만들기 3 B,anime,P5_2_make,시아의 상반신 — 국수 그릇을 들고 카메라를 보며 웃는 광고 사진 같은 얼굴
+d5_1a.webp,05_body.html,5부 연습 1 a,anime,P5_3_drill,"모아의 상반신 — 시선을 위로 띄우고 입을 조금 벌린 멍한 얼굴, 눈꺼풀은 보통"
+d5_1b.webp,05_body.html,5부 연습 1 b,anime,P5_3_drill,모아의 상반신 — 위 눈꺼풀이 검은자 위쪽을 덮고 고개가 기운 졸린 얼굴
+d5_2a.webp,05_body.html,5부 연습 2 a,anime,P5_3_drill,한여름 볕 아래 시아의 상반신 — 손으로 부채질하며 볼에 땀 한 줄기가 흐르는 얼굴
+d5_2b.webp,05_body.html,5부 연습 2 b,anime,P5_3_drill,한여름 볕 아래 시아의 상반신 — 입을 벌리고 눈꼬리가 처지며 땀이 얼굴과 목을 따라 길게 흐르고 머리 위에 김이 오르는 얼굴
+d5_3a.webp,05_body.html,5부 연습 3 a,anime,P5_3_drill,송년 모임의 하루 — 볼이 붉고 八자 눈썹으로 눈을 감은 채 입을 크게 벌려 기분 좋게 웃는 얼굴
+d5_3b.webp,05_body.html,5부 연습 3 b,anime,P5_3_drill,송년 모임의 하루 — 볼이 붉고 눈물이 크게 맺힌 채 입이 물결치며 감동해 우는 얼굴
+s6_1_shout.webp,06_drama.html,6부 1단계,anime,P6_1_steps,"연극 의상의 하루가 종이 방패를 들고 외치는 얼굴 — 윗입술이 올라가고 입꼬리가 입 가운데 높이에서 옆으로 뻗으며 아래 이가 보이는 크게 벌린 입, 작은 검은자"
+s6_2_spell.webp,06_drama.html,6부 2단계,anime,P6_1_steps,"연극 의상의 시아가 반짝이 지팡이를 앞으로 들고 주문을 외우는 얼굴 — 지팡이 끝의 빛이 아래에서 얼굴을 비춰 턱 아래는 밝고 눈 위는 그늘진, 반쯤 뜬 집중한 눈"
+s6_3_impact.webp,06_drama.html,6부 3단계,anime,P6_1_steps,"연극 의상의 하루가 색종이 대포를 종이 방패로 막는 순간의 얼굴 — 한쪽 눈은 질끈 감기고 다른 쪽은 반쯤 뜬 채 이를 악물고 고개를 젖혀 머리카락이 흩날리는, 상처 없는 충격"
+s6_4_faint.webp,06_drama.html,6부 4단계,anime,P6_1_steps,"두 장 나란히 — 왼쪽은 소파에서 편안하게 잠든 시아(평평한 눈썹, 아래로 휜 감은 눈), 오른쪽은 연극 무대에서 쓰러지는 연기를 하는 하루(八자 눈썹, 곧은 감은 눈, 크게 기운 고개, 땀)"
+m6_1a.webp,06_drama.html,6부 직접 만들기 1 A,anime,P6_2_make,기사 의상의 하루 — 윗입술이 올라가고 입꼬리가 입 가운데 높이에서 옆으로 뻗으며 아래 이가 보이는 외치는 얼굴
+m6_1b.webp,06_drama.html,6부 직접 만들기 1 B,anime,P6_2_make,기사 의상의 하루 — 입을 아래로만 크게 벌려 입꼬리가 위쪽에 붙은 얼굴
+m6_2a.webp,06_drama.html,6부 직접 만들기 2 A,anime,P6_2_make,"마법사 의상의 시아 — 지팡이 끝 빛이 아래에서 비춰 턱은 밝고 눈 위가 그늘진, 반쯤 뜬 집중한 얼굴"
+m6_2b.webp,06_drama.html,6부 직접 만들기 2 B,anime,P6_2_make,마법사 의상의 시아 — 같은 표정에 위에서 오는 부드러운 실내 조명
+m6_3a.webp,06_drama.html,6부 직접 만들기 3 A,anime,P6_2_make,"기사 의상의 하루가 무대에서 쓰러지는 연기 — 八자 눈썹, 곧게 감은 눈, 작게 벌린 입, 크게 기운 고개, 땀 한 방울"
+m6_3b.webp,06_drama.html,6부 직접 만들기 3 B,anime,P6_2_make,기사 의상의 하루 — 같은 자세에 평온한 눈썹과 아래로 휜 감은 눈
+d6_1a.webp,06_drama.html,6부 연습 1 a,anime,P6_3_drill,기사 의상의 하루 — 입을 중간만큼 열고 입꼬리가 가운데에 있는 '가자!' 정도의 외침
+d6_1b.webp,06_drama.html,6부 연습 1 b,anime,P6_3_drill,"기사 의상의 하루 — 입을 크게 열고 아래 이가 보이며 얼굴 둘레에 속도선, 머리카락이 흩날리는 큰 외침"
+d6_2a.webp,06_drama.html,6부 연습 2 a,anime,P6_3_drill,마법사 의상의 시아 — 지팡이의 따뜻한 노란 빛이 아래에서 얼굴을 비추는 차분한 주문
+d6_2b.webp,06_drama.html,6부 연습 2 b,anime,P6_3_drill,마법사 의상의 시아 — 지팡이의 차가운 푸른 빛이 아래에서 얼굴을 비추는 같은 표정
+d6_3a.webp,06_drama.html,6부 연습 3 a,anime,P6_3_drill,무대 위 기사 의상의 하루 — 한쪽 팔로 몸을 받치고 미간을 찌푸리며 이를 악문 쓰러짐 연기
+d6_3b.webp,06_drama.html,6부 연습 3 b,anime,P6_3_drill,"무대 위 기사 의상의 하루 — 八자 눈썹에 곧게 감은 눈, 고개가 크게 기운 쓰러짐 연기"
+s7_1_prompt.webp,07_ai_faces.html,7부 1단계,anime,P7_1_steps,"모아의 얼굴 두 장 — 왼쪽은 '수줍음' 한 낱말로 만든 무난한 미소, 오른쪽은 눈썹·눈·입·기호를 적은 문장으로 만든 八자 눈썹·피한 시선·물결 입·빗금 홍조의 쑥스러운 얼굴"
+s7_2_anchor.webp,07_ai_faces.html,7부 2단계,anime,P7_1_steps,"모아 기준 시트를 옆에 두고 만든 표정 네 장 — 기쁨·놀람·슬픔·화, 네 장 모두 흰 프릴 머리띠와 왼쪽 귀 위 흰 리본, 재빛 베이지 웨이브 머리가 그대로인 그림"
+s7_3_style.webp,07_ai_faces.html,7부 3단계,anime,P7_1_steps,"같은 강한 부끄러움의 모아 세 장 — 왼쪽 애니풍(빗금 홍조와 땀방울), 가운데 반실사(옅은 홍조와 젖은 눈), 오른쪽 실사풍 코스프레 성인 모델(붉어진 볼과 눈가의 작은 주름)"
+s7_4_sheet.webp,07_ai_faces.html,7부 4단계,anime,P7_1_steps,"모아의 표정 시트 12장 — 같은 구도·같은 머리띠와 왼쪽 리본에, 무표정·미소·기쁨·쑥스러움·놀람·철렁함·진지함·화·슬픔·애틋함·당황·졸음이 세 줄 네 장으로 놓인 그림"
+m7_1a.webp,07_ai_faces.html,7부 직접 만들기 1 A,anime,P7_2_make,"모아의 상반신 — 부품 네 줄로 적은 철렁함: 올라간 눈썹, 하이라이트 두 개의 큰 눈, 입꼬리가 살짝 올라간 작은 입, 빗금 홍조"
+m7_1b.webp,07_ai_faces.html,7부 직접 만들기 1 B,anime,P7_2_make,모아의 상반신 — '철렁함(heart-fluttering)' 한 낱말로 만든 얼굴
+m7_2a.webp,07_ai_faces.html,7부 직접 만들기 2 A,anime,P7_2_make,"모아의 상반신 — 기준 시트를 첨부하고 고정값을 적어 만든 기쁜 얼굴(흰 프릴 머리띠 하나, 왼쪽 귀 위 흰 리본 하나)"
+m7_2b.webp,07_ai_faces.html,7부 직접 만들기 2 B,anime,P7_2_make,"첨부 없이 '모아, 메이드 인턴'이라는 이름만으로 만든 기쁜 얼굴"
+m7_3a.webp,07_ai_faces.html,7부 직접 만들기 3 A,real,P7_2_make,실사풍 — 모아로 분장한 가상의 성인 모델이 볼이 붉어지고 시선을 피하며 수줍게 웃는 사진
+m7_3b.webp,07_ai_faces.html,7부 직접 만들기 3 B,real,P7_2_make,실사풍 — 같은 사진에 만화식 빗금 홍조와 땀방울 기호가 스티커처럼 붙은 그림
+d7_1a.webp,07_ai_faces.html,7부 연습 1 a,anime,P7_3_drill,"모아의 기준 표정 — 정면 상반신, 무표정, 흰 배경, 머리띠와 왼쪽 귀 위 리본"
+d7_1b.webp,07_ai_faces.html,7부 연습 1 b,anime,P7_3_drill,"같은 그림에서 얼굴만 바뀐 모아 — 八자 눈썹, 피한 시선, 물결 입, 빗금 홍조"
+d7_2a.webp,07_ai_faces.html,7부 연습 2 a,anime,P7_3_drill,"모아의 표정 네 장 한 줄 — 미소·쑥스러움·진지함·졸음, 같은 구도와 머리띠·리본"
+d7_2b.webp,07_ai_faces.html,7부 연습 2 b,anime,P7_3_drill,"모아의 표정 네 장 한 줄 — 크게 웃음·외침·엉엉 울음·당황, 같은 구도와 머리띠·리본"
+d7_3a.webp,07_ai_faces.html,7부 연습 3 a,anime,P7_3_drill,하루의 상반신 — 부품 네 줄로 적은 철렁함
+d7_3b.webp,07_ai_faces.html,7부 연습 3 b,anime,P7_3_drill,시아의 상반신 — 하루와 같은 부품 문장으로 만든 철렁함
+f1_samesmile.webp,08_failure_lab.html,8부 실패 f1,anime,P8_fails_A,모아의 얼굴 네 장이 모두 비슷한 부드러운 미소 — 감정 낱말만 바뀌고 눈썹·눈·입은 거의 같은 의도적 실패 그림
+f1_fixed.webp,08_failure_lab.html,8부 고친 그림 f1,anime,P8_fails_A,"모아의 얼굴 네 장 — 기쁨(웃는 눈과 벌린 입), 슬픔(八자 눈썹과 처진 입), 놀람(올라간 눈썹과 동그란 입), 화(치켜뜬 눈썹과 미간 주름)로 확실히 다른 그림"
+f2_happyconf.webp,08_failure_lab.html,8부 실패 f2,anime,P8_fails_A,시아가 눈까지 활짝 웃는 해맑은 얼굴 — 자신감을 요청했는데 그냥 기쁜 얼굴로 나온 의도적 실패 그림
+f2_fixed.webp,08_failure_lab.html,8부 고친 그림 f2,anime,P8_fails_A,"시아의 자신만만한 웃음 — 이가 보이게 웃는 입, 덜 웃는 눈, 안쪽이 살짝 내려간 눈썹으로 상대를 똑바로 보는 얼굴"
+f3_angryserious.webp,08_failure_lab.html,8부 실패 f3,anime,P8_fails_B,시아가 미간에 깊은 주름을 잡고 노려보는 얼굴 — 진지함을 요청했는데 화난 얼굴로 나온 의도적 실패 그림
+f3_fixed.webp,08_failure_lab.html,8부 고친 그림 f3,anime,P8_fails_B,시아의 맑은 진지함 — 눈썹 안쪽만 살짝 내리고 미간 주름 없이 정면을 차분히 보며 입을 다문 얼굴
+f4_overcry.webp,08_failure_lab.html,8부 실패 f4,anime,P8_fails_B,하루가 입을 크게 벌리고 눈물을 쏟으며 엉엉 우는 얼굴 — 애틋함을 요청했는데 크게 우는 얼굴로 나온 의도적 실패 그림
+f4_fixed.webp,08_failure_lab.html,8부 고친 그림 f4,anime,P8_fails_B,"하루의 애틋한 얼굴 — 八자 눈썹, 젖어 반짝이는 눈, 눈물 한 방울, 거의 다문 입으로 조용히 바라보는 얼굴"
+f5_noblush.webp,08_failure_lab.html,8부 실패 f5,anime,P8_fails_C,모아가 시선을 피하며 살짝 웃지만 볼에 홍조가 전혀 없는 얼굴 — 쑥스러움이 그냥 딴청으로 보이는 의도적 실패 그림
+f5_fixed.webp,08_failure_lab.html,8부 고친 그림 f5,anime,P8_fails_C,모아의 쑥스러운 얼굴 — 시선을 피하는 미소에 볼의 빗금 홍조 두세 줄과 물결 입이 더해진 얼굴
+f6_nosweat.webp,08_failure_lab.html,8부 실패 f6,anime,P8_fails_C,박사가 정면을 보며 편안하게 미소 짓는 얼굴 — 얼버무림을 요청했는데 시선도 땀도 없어 그냥 웃는 얼굴로 나온 의도적 실패 그림
+f6_fixed.webp,08_failure_lab.html,8부 고친 그림 f6,anime,P8_fails_C,박사가 시선을 위 옆으로 피하며 어색하게 웃고 이마에 땀 두 방울이 맺힌 얼버무리는 얼굴
+f7_drift.webp,08_failure_lab.html,8부 실패 f7,anime,P8_fails_D,모아로 요청한 얼굴 세 장 — 둘째는 리본이 오른쪽에 있고 셋째는 머리띠가 없고 머리색이 갈색으로 바뀐 의도적 실패 그림
+f7_fixed.webp,08_failure_lab.html,8부 고친 그림 f7,anime,P8_fails_D,"기준 시트를 첨부해 다시 만든 모아의 기쁨·놀람·화 세 장 — 세 장 모두 흰 프릴 머리띠와 왼쪽 귀 위 흰 리본, 재빛 베이지 웨이브 머리"
+f8_shortsweat.webp,08_failure_lab.html,8부 실패 f8,anime,P8_fails_D,시아가 짧은 땀방울 하나를 이마에 달고 눈을 크게 뜬 얼굴 — 더위를 요청했는데 긴장·당황한 얼굴로 보이는 의도적 실패 그림
+f8_fixed.webp,08_failure_lab.html,8부 고친 그림 f8,anime,P8_fails_D,더위에 지친 시아 — 입을 조금 벌리고 눈꼬리가 처지며 얼굴을 따라 땀이 길게 흐르고 머리 위에 옅은 김이 오르는 얼굴
