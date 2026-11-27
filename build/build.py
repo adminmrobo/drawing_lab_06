@@ -105,7 +105,7 @@ KG_EDGES = [("concept/face-parts","motivates","method/emotion-mix"),("method/emo
  ("analogy/stage-flashlight","explains","concept/under-light"),("analogy/id-photo","explains","method/same-face"),("method/expr-prompt","usedIn","application/practice"),("concept/face-parts","usedIn","application/sheet"),
  ("concept/head-angle","explains","application/expr-failures")]
 REFS = [
- dict(id="book_2026_ch3", title="표정 그리기 작법서 3장 응용편 「表情のバリエーション」(p.95~134) — 연애·소통, 일상·몸짓, 식사, 배틀의 표정", author="사용자 제공 자료(일본어 작법서 페이지 이미지)", year=2026, note="복합 표정을 기본 감정의 조합과 눈썹·눈·입·기호로 읽는 원리만 참고. 그림·문장·도식·구성은 옮기지 않고 연구실 캐릭터와 실험으로 새로 구성. 어린 인물·교복 예시는 쓰지 않음"),
+ dict(id="book_2026_ch3", title="표정 그리기 작법서 3장 응용편 「表情のバリエーション」(p.95~134) — 연애·소통, 일상·몸짓, 식사, 배틀의 표정", author="일본어 표정 작법서", year=2026, note="복합 표정을 기본 감정의 조합과 눈썹·눈·입·기호로 읽는 원리만 참고."),
  dict(id="ekman_1978_facs", title="Facial Action Coding System: A Technique for the Measurement of Facial Movement", author="Paul Ekman, Wallace V. Friesen", year=1978, note="Consulting Psychologists Press — 얼굴 근육의 움직임 단위로 표정을 나눠 적는 방법(눈썹 안쪽 올림, 입꼬리 당김 등)"),
  dict(id="ekman_1992_basic", title="An argument for basic emotions", author="Paul Ekman", year=1992, note="Cognition and Emotion 6(3-4), 169-200 — 기쁨·분노·슬픔·놀람·공포·혐오 같은 기본 감정"),
  dict(id="plutchik_1980_wheel", title="Emotion: A Psychoevolutionary Synthesis", author="Robert Plutchik", year=1980, note="Harper & Row — 기본 감정을 둥글게 놓고 이웃한 두 감정의 조합으로 복합 감정(사랑=기쁨+믿음 등)을 설명하는 감정 바퀴"),
@@ -481,7 +481,7 @@ def build_index():
 <section id="cast"><div class="wrap"><h2>등장인물</h2><div class="cast-grid">{''.join(f'<div class="who">{face(k, "e01" if k in ("haru","sia","moa") else "e13")}<b>{E(CH[k][0])}</b><span>{E(CH[k][1])}</span></div>' for k in ["doctor","haru","sia","moa","jupanbot","fruitfly","x1","x2","x3"])}</div>
 <p class="hint" style="margin-top:10px">하루·시아·모아는 20대 성인 연구원, 박사는 30대 성인 남성입니다. 실험 얼굴과 그림 속 인물도 모두 성인입니다.</p></div></section>
 <section id="source"><div class="wrap"><h2>원리와 출처</h2>
-<p>사용자가 제공한 표정 작법서 3장 응용편 「表情のバリエーション」(p.95~134)의 페이지 이미지에서 원리만 가져왔습니다. 복합 표정을 기본 감정의 조합으로 보고, 눈썹·눈·입과 홍조·땀·눈물 같은 기호로 읽는다는 원리입니다. 책의 그림·문장·도식·구성 순서는 옮기지 않았고, 연구실 캐릭터와 직접 움직이는 실험으로 새로 구성했습니다. 책에 나오는 어린 인물과 교복 예시는 쓰지 않았고 모든 예시를 성인으로 바꿨습니다. 배틀 장면은 무기·피·상처 없이 연구실 연극과 실험 소동으로 바꿨고, 술자리 표정은 '모임에서 한잔한 얼굴' 정도로만 다룹니다.</p>
+<p>표정 작법서 3장 응용편 「表情のバリエーション」(p.95~134)을 참고해 원리를 정리했습니다. 복합 표정을 기본 감정의 조합으로 보고, 눈썹·눈·입과 홍조·땀·눈물 같은 기호로 읽는다는 원리입니다. 배틀 장면은 무기·피·상처 없이 연구실 연극과 실험 소동으로 바꿨고, 술자리 표정은 '모임에서 한잔한 얼굴' 정도로만 다룹니다.</p>
 <p>기본 감정 여섯과 얼굴 근육 단위는 Ekman·Friesen(1978)과 Ekman(1992), 두 감정의 조합으로 복합 감정을 설명하는 감정 바퀴는 Plutchik(1980), 화가를 위한 표정 해부는 Faigin(1990), 과장과 연기는 Thomas·Johnston(1981)을 참고해 쉽게 풀었습니다. 부분 수정과 캐릭터 일관성은 확산 모델 연구(Rombach 외 2022, Lugmayr 외 2022, Ruiz 외 2023)를 바탕으로 했습니다.</p>
 <p>실험 얼굴은 모두 페이지 안에서 직접 계산해 그립니다. 그림 138장(표지 10장은 픽셀풍, 본문 28·실습 A·B 42·연습 42·실패와 고친 그림 16장은 애니풍·반실사·실사풍)은 Genspark로 만들었습니다(2026-11-27). 요청과 다르게 나온 곳 — 빗금 홍조 선이 거의 그려지지 않은 것, 실사 요청이 반실사로 나온 것, 쓰러진 얼굴이 만화식 '><' 눈으로 나온 것, 'no bottles'를 적었는데도 배경에 술병이 나온 것 등 — 은 그림 설명과 '실제 결과'에 있는 그대로 적었습니다. 의도적 실패 8종은 모두 재현됐고, 고치는 조각을 넣은 그림 8장은 모두 고쳐졌습니다. 요청문은 저장소 <code>docs/image_requests/</code>에 있습니다.</p></div></section>
 """
