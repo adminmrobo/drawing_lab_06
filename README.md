@@ -25374,3 +25374,9 @@ grep -o "칸\|사다리\|관통" -r *.html practice/*.html   # 금지어 0건
 ```
 
 Tên nhân vật, thiết lập và tranh không được sử dụng khi chưa có sự đồng ý của tác giả bản quyền Ahn Sangsun. Tranh nhân vật: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
+
+## 마지막 장 · 런웨이 — AI에게 건네는 드로잉 규칙 (2026-12-05)
+
+- `runway.html` — 하루(형태)·시아(표현)·모아(마감)가 이 편의 원리를 규칙 카드 3줄씩으로 AI에게 건네고, 규칙 그대로(1세트)와 보강판(2세트)을 그려 X1·X2·X3·작화선생이 심사한 뒤 최종 프롬프트를 독자에게 넘기는 1관 공통 장.
+- 다시 만들기: `python3 build/runway.py` (원본 `build/runway_series.json`, 규칙 묶음 `docs/runway_rules.json`·`docs/RUNWAY_RULES.md`, 그림 요청문 `docs/runway_jobs.jsonl`). build.py로 목차를 다시 만든 뒤에는 한 번 더 돌린다.
+- 1관 통합 드로잉 규칙서: https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/runway_all.html

@@ -1,0 +1,152 @@
+{
+ "version": "1.0",
+ "date": "2026-12-05",
+ "sid": "d06",
+ "repo": "drawing_lab_06",
+ "short": "구조 먼저 그리기 연구실 06 · 표정 편",
+ "theme": "부품 네 개 · 섞인 감정 · 숨기는 얼굴",
+ "stage": "무대 뒤 거울 앞 런웨이",
+ "stage_en": "a backstage mirror with round bulbs beside the runway",
+ "parts": [
+  [
+   "01_parts.html",
+   "1부 표정 부품"
+  ],
+  [
+   "04_unease.html",
+   "4부 흔들리는 마음"
+  ],
+  [
+   "07_ai_faces.html",
+   "7부 AI로 표정 만들기"
+  ]
+ ],
+ "framing": "knee-up shot, the face large and clearly visible",
+ "outfit": {
+  "haru": "white shirt with a lavender ribbon tie",
+  "sia": "black knit dress below the knee",
+  "moa": "cream blouse and brown cardigan"
+ },
+ "outfit_ko": {
+  "haru": "흰 셔츠와 리본 타이(자신감)",
+  "sia": "검은 니트 원피스(긴장을 숨기는 얼굴)",
+  "moa": "크림 블라우스와 꽃다발(시원섭섭)"
+ },
+ "pose": {
+  "haru": "confident smile before her walk, one hand on the chest",
+  "sia": "pretending to be calm while nervous: smiling mouth, eyes glancing away, head slightly lowered",
+  "moa": "bittersweet: smiling with sad eyebrows, holding a bouquet"
+ },
+ "style": null,
+ "rules": {
+  "haru": [
+   [
+    "감정 낱말 대신 부품 네 개(눈썹·눈·입·기호)를 적는다.",
+    "Describe four parts instead of an emotion word.",
+    "Describe the face part by part: eyebrows, eyes, mouth, and one symbol; never rely on a single emotion word."
+   ],
+   [
+    "눈썹 머리의 높이와 기울기를 정한다.",
+    "Set the height and tilt of the inner eyebrows.",
+    "Confidence: eyebrows relaxed and level, inner ends neither raised nor lowered."
+   ],
+   [
+    "입꼬리 방향과 입 모양을 정한다.",
+    "Set the mouth corners and the mouth shape.",
+    "Confident smile: mouth corners up, lips closed or slightly open showing the upper teeth."
+   ]
+  ],
+  "sia": [
+   [
+    "섞인 감정은 부품을 나눠 쓴다.",
+    "Mixed feelings split the parts.",
+    "Mixed feeling: the mouth smiles while the eyebrows and eyes show worry — each part from a different emotion."
+   ],
+   [
+    "숨기는 마음은 시선과 고개에서 들킨다.",
+    "Hidden feelings leak through the gaze and the head.",
+    "Hidden nerves: eyes glance sideways away from the camera, head lowered about 10 degrees, even though the mouth smiles."
+   ],
+   [
+    "몸 상태(긴장·추위)도 얼굴을 바꾼다.",
+    "Body state changes the face too.",
+    "Nervous body: shoulders slightly raised, fingers fidgeting with the sleeve."
+   ]
+  ],
+  "moa": [
+   [
+    "만화 기호는 한두 개만.",
+    "Only one or two manga symbols.",
+    "At most two symbols (for example a small sweat drop, light blush lines); no clutter of marks."
+   ],
+   [
+    "눈썹은 슬픔, 입은 웃음 — 시원섭섭한 얼굴.",
+    "Sad brows, smiling mouth.",
+    "Bittersweet: inner eyebrow ends raised (sad), mouth corners gently up (smile), eyes slightly moist with one highlight."
+   ],
+   [
+    "같은 조명·같은 크기로 그려야 표정을 비교할 수 있다.",
+    "Same light and size to compare expressions.",
+    "Keep the same soft front light and the same head size as the character sheet so expressions can be compared."
+   ]
+  ]
+ },
+ "weak": [
+  "부품마다 위·아래 방향을 따로 적었다",
+  "고개 각도를 숫자로 적었다",
+  "기호 개수를 두 개 이하로 못 박았다"
+ ],
+ "baseline": [
+  [
+   "모든 인물은 20대 성인이다. 성인 비율(약 7두신)로 그린다.",
+   "All characters are adult women in their twenties, adult proportions of about 7 heads tall."
+  ],
+  [
+   "노출·속옷·몸에 비치는 옷, 특정 신체 부위 강조를 그리지 않는다.",
+   "No nudity, no underwear, no see-through clothing, no emphasis on specific body parts."
+  ],
+  [
+   "학교 교복과 학교 옷 이름을 쓰지 않는다. 치마는 무릎 길이 이상.",
+   "No school uniforms or school clothing; skirts at knee length or longer."
+  ],
+  [
+   "실존 인물·유명 캐릭터를 닮게 그리지 않는다. 그림 안에 글자·숫자·로고를 넣지 않는다.",
+   "Not resembling any real person or famous character; no text, numbers or logos in the image."
+  ]
+ ],
+ "chars": {
+  "haru": [
+   "하루",
+   "분홍 머리, 정수리 번 정확히 2개, 앞머리 가운데 남색 줄 1개, 큰 파란 눈",
+   "Haru: woman in her twenties, pink hair with EXACTLY TWO round buns on top and ONE navy streak in the center of the bangs, big blue eyes"
+  ],
+  "sia": [
+   "시아",
+   "긴 흑발, 머리 장식 없음, 회색 눈, 작은 은 귀걸이",
+   "Sia: woman in her twenties, long jet-black straight hair, no hair accessories, gray eyes, small silver earrings"
+  ],
+  "moa": [
+   "모아",
+   "긴 회갈색 머리, 흰 프릴 머리띠, 왼쪽 귀 위(화면 오른쪽) 흰 리본 1개, 호박색 눈",
+   "Moa: woman in her twenties, long ash-beige hair, white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes"
+  ]
+ },
+ "role": {
+  "haru": [
+   "형태",
+   "구조·비율·자리"
+  ],
+  "sia": [
+   "표현",
+   "빛·감정·움직임"
+  ],
+  "moa": [
+   "마감",
+   "소재·디테일·점검"
+  ]
+ },
+ "judging": {},
+ "comments": {},
+ "final": {},
+ "actual": {}
+}
