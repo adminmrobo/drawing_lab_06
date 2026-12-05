@@ -1,0 +1,308 @@
+{
+ "en": {
+  "short": "Structure-First Drawing Lab 06 · Expressions",
+  "theme": "four parts · mixed feelings · hidden faces",
+  "stage": "a runway by the backstage mirror",
+  "parts": [
+   "Part 1 Expression parts",
+   "Part 4 An unsteady heart",
+   "Part 7 Expressions with AI"
+  ],
+  "rules": {
+   "haru": [
+    "Write four parts (brows, eyes, mouth, symbol) instead of an emotion word.",
+    "Set the height and tilt of the inner eyebrows.",
+    "Set the direction of the mouth corners and the mouth shape."
+   ],
+   "sia": [
+    "Mixed feelings split the parts between emotions.",
+    "A hidden feeling leaks through the gaze and the head.",
+    "Body states (nerves, cold) change the face too."
+   ],
+   "moa": [
+    "Only one or two manga symbols.",
+    "Sad brows, smiling mouth — a bittersweet face.",
+    "Same light and size, so expressions can be compared."
+   ]
+  },
+  "weak": [
+   "wrote up or down separately for each part",
+   "wrote the head angle as a number",
+   "capped the symbols at two"
+  ],
+  "outfit": {
+   "haru": "white shirt and ribbon tie (confidence)",
+   "sia": "black knit dress (hiding nerves)",
+   "moa": "cream blouse and bouquet (bittersweet)"
+  },
+  "comments": {
+   "x1": "Sia's and Moa's outfits changed to the character-sheet outfits. The facial fixed features match.",
+   "x2": "Sia's 'hidden feeling' showed in Set 2 through her gaze and hands.",
+   "x3": "The expressions are natural, not exaggerated.",
+   "teacher": "Writing results you can see on the body — 'gaze to the side, head down 10 degrees, fiddling with the sleeve' — brought out the mixed feeling."
+  },
+  "actual": {
+   "s1_haru": "A confident smile, hand on her chest",
+   "s1_sia": "An apron dress came out instead of the black knit dress. She looks at the camera, so the nerves barely show",
+   "s1_moa": "Holding a bouquet with sad brows and a smiling mouth",
+   "s2_haru": "One sparkle symbol was added",
+   "s2_sia": "Fiddling with her sleeve and glancing slightly away",
+   "s2_moa": "The bittersweet face holds. An apron and plaid bow tie appeared"
+  }
+ },
+ "zh": {
+  "short": "先画结构的绘画实验室 06 · 表情篇",
+  "theme": "四个部件 · 混合情绪 · 隐藏的脸",
+  "stage": "后台镜子旁的T台",
+  "parts": [
+   "第1部 表情部件",
+   "第4部 动摇的心",
+   "第7部 用AI做表情"
+  ],
+  "rules": {
+   "haru": [
+    "不写情绪词，写四个部件（眉、眼、嘴、符号）。",
+    "定下眉头的高度和倾斜。",
+    "定下嘴角方向和嘴形。"
+   ],
+   "sia": [
+    "混合情绪就把部件分给不同情绪。",
+    "隐藏的心思会从视线和头部露出来。",
+    "身体状态（紧张、寒冷）也会改变脸。"
+   ],
+   "moa": [
+    "漫画符号只用一两个。",
+    "眉毛是悲伤，嘴是笑 — 又欣慰又不舍的脸。",
+    "同样的光、同样的大小，才能比较表情。"
+   ]
+  },
+  "weak": [
+   "每个部件分别写出向上或向下",
+   "用数字写出头部角度",
+   "把符号限定在两个以内"
+  ],
+  "outfit": {
+   "haru": "白衬衫和蝴蝶结领带（自信）",
+   "sia": "黑色针织连衣裙（藏起紧张的脸）",
+   "moa": "奶油色衬衫和花束（又欣慰又不舍）"
+  },
+  "comments": {
+   "x1": "Sia和Moa的服装变成了设定表的服装。脸部固定特征是对的。",
+   "x2": "Sia“隐藏的心思”在第2组通过视线和手表现出来了。",
+   "x3": "表情自然，不夸张。",
+   "teacher": "写出身体上看得见的结果 —“视线偏向一侧、低头10度、摆弄袖子”— 混合情绪就出来了。"
+  },
+  "actual": {
+   "s1_haru": "手按胸口、自信的微笑",
+   "s1_sia": "出来的是围裙连衣裙，不是黑色针织连衣裙。看着镜头，紧张不太明显",
+   "s1_moa": "抱着花束，眉毛悲伤、嘴在笑",
+   "s2_haru": "多了一个闪光符号",
+   "s2_sia": "摆弄袖子，视线稍稍躲开",
+   "s2_moa": "又欣慰又不舍的脸不变。出现了围裙和格子领结"
+  }
+ },
+ "ja": {
+  "short": "構造からまず描く研究室 06 · 表情編",
+  "theme": "4つのパーツ · 混ざった感情 · 隠す顔",
+  "stage": "楽屋の鏡のそばのランウェイ",
+  "parts": [
+   "第1部 表情パーツ",
+   "第4部 揺れる心",
+   "第7部 AIで表情を作る"
+  ],
+  "rules": {
+   "haru": [
+    "感情の単語ではなく、パーツ4つ（眉・目・口・記号）を書く。",
+    "眉頭の高さと傾きを決める。",
+    "口角の向きと口の形を決める。"
+   ],
+   "sia": [
+    "混ざった感情はパーツを分けて使う。",
+    "隠す気持ちは視線と首でばれる。",
+    "体の状態（緊張・寒さ）も顔を変える。"
+   ],
+   "moa": [
+    "マンガ記号は1つか2つだけ。",
+    "眉は悲しみ、口は笑い — うれしさと寂しさが混ざった顔。",
+    "同じ光・同じ大きさで描くと表情を比べられる。"
+   ]
+  },
+  "weak": [
+   "パーツごとに上・下の向きを別々に書いた",
+   "首の角度を数字で書いた",
+   "記号の数を2つ以下に固定した"
+  ],
+  "outfit": {
+   "haru": "白いシャツとリボンタイ（自信）",
+   "sia": "黒いニットワンピース（緊張を隠す顔）",
+   "moa": "クリーム色のブラウスと花束（うれしくて寂しい）"
+  },
+  "comments": {
+   "x1": "シアとモアの衣装が設定シートの衣装に変わりました。顔の固定値は合っています。",
+   "x2": "シアの「隠す気持ち」が第2セットで視線と手に出ました。",
+   "x3": "表情が自然で、大げさではありません。",
+   "teacher": "「視線は横へ、首を10度下げ、袖をいじる」のように体に見える結果を書いたら、混ざった感情が出ました。"
+  },
+  "actual": {
+   "s1_haru": "胸に手を当てた自信のある笑顔",
+   "s1_sia": "頼んだ黒いニットワンピースではなくエプロンワンピースが出た。視線がカメラ向きで緊張があまり出ていない",
+   "s1_moa": "花束を抱え、眉は悲しく口は笑っている",
+   "s2_haru": "きらめきの記号が1つ加わった",
+   "s2_sia": "袖をいじりながら少し視線をそらす",
+   "s2_moa": "うれしくて寂しい顔はそのまま。エプロンとチェックの蝶ネクタイが出た"
+  }
+ },
+ "ru": {
+  "short": "Сначала структура · Лаборатория 06 · Выражения лица",
+  "theme": "четыре детали · смешанные чувства · скрываемое лицо",
+  "stage": "подиум у гримёрного зеркала",
+  "parts": [
+   "Часть 1 Детали выражения",
+   "Часть 4 Колеблющееся сердце",
+   "Часть 7 Выражения с ИИ"
+  ],
+  "rules": {
+   "haru": [
+    "Вместо слова-эмоции записать четыре детали (брови, глаза, рот, значок).",
+    "Задать высоту и наклон внутренних концов бровей.",
+    "Задать направление уголков и форму рта."
+   ],
+   "sia": [
+    "Смешанное чувство делит детали между эмоциями.",
+    "Скрываемое чувство выдают взгляд и наклон головы.",
+    "Состояние тела (волнение, холод) тоже меняет лицо."
+   ],
+   "moa": [
+    "Манга-значков один-два, не больше.",
+    "Брови грустные, рот улыбается — радостно-грустное лицо.",
+    "Одинаковый свет и размер, чтобы сравнивать выражения."
+   ]
+  },
+  "weak": [
+   "для каждой детали отдельно записали вверх или вниз",
+   "записали наклон головы числом",
+   "ограничили значки двумя"
+  ],
+  "outfit": {
+   "haru": "белая рубашка и галстук-бант (уверенность)",
+   "sia": "чёрное вязаное платье (скрываемое волнение)",
+   "moa": "кремовая блузка и букет (радостно-грустно)"
+  },
+  "comments": {
+   "x1": "Наряды Сии и Моа сменились нарядами с листа персонажа. Постоянные черты лица верны.",
+   "x2": "«Скрываемое чувство» Сии в наборе 2 проявилось во взгляде и руках.",
+   "x3": "Выражения естественны, без перебора.",
+   "teacher": "Когда записали видимый на теле результат — «взгляд в сторону, голова опущена на 10 градусов, теребит рукав», — смешанное чувство появилось."
+  },
+  "actual": {
+   "s1_haru": "Уверенная улыбка, рука на груди",
+   "s1_sia": "Вместо чёрного вязаного платья вышло платье с фартуком. Смотрит в камеру, волнение почти не видно",
+   "s1_moa": "С букетом: брови грустные, рот улыбается",
+   "s2_haru": "Добавился один значок-искорка",
+   "s2_sia": "Теребит рукав и слегка отводит взгляд",
+   "s2_moa": "Радостно-грустное лицо осталось. Появились фартук и клетчатая бабочка"
+  }
+ },
+ "uz": {
+  "short": "Avval tuzilishni chizing · Laboratoriya 06 · Ifoda",
+  "theme": "to‘rt qism · aralash his · yashirin yuz",
+  "stage": "parda ortidagi oyna yonidagi podium",
+  "parts": [
+   "1-qism Ifoda qismlari",
+   "4-qism Tebranuvchi ko‘ngil",
+   "7-qism AI bilan ifoda yaratish"
+  ],
+  "rules": {
+   "haru": [
+    "His so‘zi o‘rniga to‘rt qismni (qosh, ko‘z, og‘iz, belgi) yozing.",
+    "Qosh boshining balandligi va qiyaligini belgilang.",
+    "Og‘iz burchaklari yo‘nalishi va og‘iz shaklini belgilang."
+   ],
+   "sia": [
+    "Aralash his qismlarni turli hislarga bo‘lib beradi.",
+    "Yashirin his nigoh va boshdan sezilib qoladi.",
+    "Tana holati (hayajon, sovuq) ham yuzni o‘zgartiradi."
+   ],
+   "moa": [
+    "Manga belgilari bitta-ikkita xolos.",
+    "Qosh — g‘am, og‘iz — kulgi: quvonch va sog‘inch aralash yuz.",
+    "Bir xil yorug‘lik va o‘lchamda chizilsa, ifodalarni solishtirish mumkin."
+   ]
+  },
+  "weak": [
+   "har bir qism uchun yuqori yoki pastni alohida yozdik",
+   "bosh burchagini raqam bilan yozdik",
+   "belgilarni ikkitadan oshirmadik"
+  ],
+  "outfit": {
+   "haru": "oq ko‘ylak va lentali galstuk (ishonch)",
+   "sia": "qora to‘qilgan ko‘ylak (hayajonni yashirish)",
+   "moa": "krem bluzka va guldasta (quvonch va sog‘inch)"
+  },
+  "comments": {
+   "x1": "Sia va Moaning kiyimi qahramon varag‘idagi kiyimga almashdi. Yuz belgilarining o‘zi to‘g‘ri.",
+   "x2": "Sianing «yashirin his»i 2-to‘plamda nigoh va qo‘llarda ko‘rindi.",
+   "x3": "Ifodalar tabiiy, oshirib yuborilmagan.",
+   "teacher": "«Nigoh yon tomonga, bosh 10 daraja egik, yengini o‘ynaydi» kabi tanada ko‘rinadigan natijani yozganda aralash his chiqdi."
+  },
+  "actual": {
+   "s1_haru": "Qo‘lini ko‘ksiga qo‘ygan ishonchli tabassum",
+   "s1_sia": "Qora to‘qilgan ko‘ylak o‘rniga fartukli ko‘ylak chiqdi. Kameraga qaragani uchun hayajon kam ko‘rinadi",
+   "s1_moa": "Guldasta quchoqlagan, qoshlar g‘amgin, og‘iz kulgan",
+   "s2_haru": "Bitta yaltiroq belgi qo‘shildi",
+   "s2_sia": "Yengini o‘ynab, nigohini biroz chetga oladi",
+   "s2_moa": "Quvonch va sog‘inch aralash yuz saqlandi. Fartuk va katakli bo‘yinbog‘ chiqdi"
+  }
+ },
+ "vi": {
+  "short": "Vẽ cấu trúc trước · Phòng thí nghiệm 06 · Biểu cảm",
+  "theme": "bốn bộ phận · cảm xúc pha trộn · gương mặt che giấu",
+  "stage": "sàn diễn cạnh gương hậu trường",
+  "parts": [
+   "Phần 1 Bộ phận biểu cảm",
+   "Phần 4 Lòng dao động",
+   "Phần 7 Tạo biểu cảm bằng AI"
+  ],
+  "rules": {
+   "haru": [
+    "Thay vì từ chỉ cảm xúc, hãy viết bốn bộ phận (mày, mắt, miệng, ký hiệu).",
+    "Định độ cao và độ nghiêng của đầu lông mày.",
+    "Định hướng khóe miệng và hình miệng."
+   ],
+   "sia": [
+    "Cảm xúc pha trộn thì chia bộ phận cho từng cảm xúc.",
+    "Cảm xúc giấu kín lộ ra qua ánh nhìn và đầu.",
+    "Trạng thái cơ thể (hồi hộp, lạnh) cũng làm đổi khuôn mặt."
+   ],
+   "moa": [
+    "Ký hiệu manga chỉ một hai cái.",
+    "Mày buồn, miệng cười — gương mặt vừa vui vừa tiếc.",
+    "Cùng ánh sáng, cùng kích thước thì mới so được biểu cảm."
+   ]
+  },
+  "weak": [
+   "ghi riêng lên hay xuống cho từng bộ phận",
+   "ghi góc đầu bằng con số",
+   "giới hạn ký hiệu tối đa hai"
+  ],
+  "outfit": {
+   "haru": "sơ mi trắng và cà vạt nơ (tự tin)",
+   "sia": "váy len đen (giấu hồi hộp)",
+   "moa": "áo blouse kem và bó hoa (vừa vui vừa tiếc)"
+  },
+  "comments": {
+   "x1": "Trang phục của Sia và Moa đổi thành trang phục trong bảng thiết lập. Đặc điểm cố định trên mặt thì đúng.",
+   "x2": "“Cảm xúc giấu kín” của Sia ở bộ 2 lộ ra qua ánh nhìn và bàn tay.",
+   "x3": "Biểu cảm tự nhiên, không phóng đại.",
+   "teacher": "Viết kết quả thấy được trên cơ thể — “nhìn sang bên, cúi đầu 10 độ, mân mê tay áo” — thì cảm xúc pha trộn hiện ra."
+  },
+  "actual": {
+   "s1_haru": "Nụ cười tự tin, tay đặt lên ngực",
+   "s1_sia": "Ra váy tạp dề thay vì váy len đen. Nhìn thẳng máy quay nên vẻ hồi hộp ít lộ",
+   "s1_moa": "Ôm bó hoa, mày buồn mà miệng cười",
+   "s2_haru": "Thêm một ký hiệu lấp lánh",
+   "s2_sia": "Mân mê tay áo, hơi né ánh nhìn",
+   "s2_moa": "Vẫn gương mặt vừa vui vừa tiếc. Xuất hiện tạp dề và nơ caro"
+  }
+ }
+}
