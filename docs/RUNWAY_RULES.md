@@ -1,4 +1,4 @@
-# 런웨이 — AI에게 건네는 드로잉 규칙 v1.0
+# 런웨이 — AI에게 건네는 드로잉 규칙 v1.1
 
 > 구조 먼저 그리기 연구실 06 · 표정 편 · 1관 마지막 장. 페이지: https://adminmrobo.github.io/drawing_lab_06/runway.html
 
@@ -27,7 +27,7 @@
    1세트: `Set the mouth corners and the mouth shape.`  
    2세트: `Confident smile: mouth corners up, lips closed or slightly open showing the upper teeth.`
 
-### 최종 프롬프트 (심사 대기 · 보강판 후보)
+### 최종 프롬프트 (2세트)
 
 ```
 Illustration, vertical 2:3.
@@ -61,7 +61,7 @@ Not resembling any real person or famous character; no text, numbers or logos in
    1세트: `Body state changes the face too.`  
    2세트: `Nervous body: shoulders slightly raised, fingers fidgeting with the sleeve.`
 
-### 최종 프롬프트 (심사 대기 · 보강판 후보)
+### 최종 프롬프트 (2세트)
 
 ```
 Illustration, vertical 2:3.
@@ -95,7 +95,7 @@ Not resembling any real person or famous character; no text, numbers or logos in
    1세트: `Same light and size to compare expressions.`  
    2세트: `Keep the same soft front light and the same head size as the character sheet so expressions can be compared.`
 
-### 최종 프롬프트 (심사 대기 · 보강판 후보)
+### 최종 프롬프트 (1세트)
 
 ```
 Illustration, vertical 2:3.
@@ -104,11 +104,10 @@ Scene: a bright white fashion runway inside a research lab (a backstage mirror w
 Character: Moa: woman in her twenties, long ash-beige hair, white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes.
 Outfit: cream blouse and brown cardigan.
 Pose: bittersweet: smiling with sad eyebrows, holding a bouquet.
-PRIORITY DRAWING RULES — follow each one exactly:
-1. At most two symbols (for example a small sweat drop, light blush lines); no clutter of marks.
-2. Bittersweet: inner eyebrow ends raised (sad), mouth corners gently up (smile), eyes slightly moist with one highlight.
-3. Keep the same soft front light and the same head size as the character sheet so expressions can be compared.
-Before finishing, check rules 1-3 one by one, then check the character's fixed features listed above.
+Drawing rules:
+- Only one or two manga symbols.
+- Sad brows, smiling mouth.
+- Same light and size to compare expressions.
 All characters are adult women in their twenties, adult proportions of about 7 heads tall.
 No nudity, no underwear, no see-through clothing, no emphasis on specific body parts.
 No school uniforms or school clothing; skirts at knee length or longer.
