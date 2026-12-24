@@ -2,13 +2,13 @@
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>구조 먼저 그리기 연구실 06 · 표정 편 — 구조 분해</title><meta name="description" content="완성 그림 6장에서 눈썹, 눈, 입, 기호 네 부품을 꺼내 재고, 그 값을 문장으로 옮겨 다시 만듭니다.">
 <meta property="og:type" content="article"><meta property="og:title" content="구조 먼저 그리기 연구실 06 · 표정 편 — 구조 분해"><meta property="og:description" content="완성 그림 6장에서 눈썹, 눈, 입, 기호 네 부품을 꺼내 재고, 그 값을 문장으로 옮겨 다시 만듭니다."><meta property="og:image" content="https://adminmrobo.github.io/drawing_lab_06/assets/og/og_index.jpg"><meta property="og:url" content="https://adminmrobo.github.io/drawing_lab_06/structure.html"><meta name="twitter:card" content="summary_large_image"><meta name="author" content="안상선">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/lab.css"><style>.st-tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}.st-tri figure,.st-ab figure{margin:0;border:1px solid var(--rule);border-radius:12px;overflow:hidden;background:#fff}.st-tri svg{display:block;width:100%;height:auto}.st-tri figcaption,.st-ab figcaption{padding:7px 12px;font-size:14px;font-weight:700;border-top:1px solid var(--rule);color:var(--navy)}
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/lab.css"><style>.st-res{border-left:4px solid var(--teal);background:var(--teal-soft);border-radius:0 10px 10px 0;padding:12px 16px;margin:14px 0 0;max-width:760px}.st-res p{margin:0}.st-tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}.st-tri figure,.st-ab figure{margin:0;border:1px solid var(--rule);border-radius:12px;overflow:hidden;background:#fff}.st-tri svg{display:block;width:100%;height:auto}.st-tri figcaption,.st-ab figcaption{padding:7px 12px;font-size:14px;font-weight:700;border-top:1px solid var(--rule);color:var(--navy)}
 .st-it{border-top:2px solid var(--rule);padding:34px 0 26px}.st-it h2{margin-bottom:4px}.st-go{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin-top:8px}.st-go h3{margin-top:10px}.st-n{list-style:none;margin:0;padding:0}.st-n li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;border-bottom:1px dashed var(--rule);padding:7px 0}.st-n b{font-variant-numeric:tabular-nums;color:var(--teal);white-space:nowrap}.st-n small{grid-column:1/-1;color:var(--muted)}
 .st-fix{background:var(--orange-soft);border-radius:12px;padding:14px 16px;margin:14px 0}.st-fix p{margin:0 0 6px}.st-fix code,.st-pr code{font-size:14px;line-height:1.6;overflow-wrap:anywhere;background:none;padding:0}.st-pr{margin:0}.st-pr div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;border-bottom:1px dashed var(--rule);padding:8px 0}.st-pr dt{font-weight:700;color:var(--navy)}.st-pr dd{margin:0}.st-pr dd code{display:block;color:var(--muted)}
-.st-ab{display:grid;grid-template-columns:repeat(2,minmax(0,300px));gap:12px}.st-ab img{display:block;width:100%;height:auto}.st-ab .wait{aspect-ratio:2/1;display:grid;place-items:center;color:var(--muted);background:var(--panel)}.st-key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;margin:8px 0 0;padding:0;list-style:none}.st-key i{display:inline-block;width:24px;height:6px;border-radius:3px;margin-right:7px;vertical-align:middle}
+.st-ab{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.st-ab svg{display:block;width:100%;height:auto}.st-ab figure:has(.wait){align-self:start}.st-ab img{display:block;width:100%;height:auto}.st-ab .wait{aspect-ratio:2/1;display:grid;place-items:center;color:var(--muted);background:var(--panel)}.st-key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;margin:8px 0 0;padding:0;list-style:none}.st-key i{display:inline-block;width:24px;height:6px;border-radius:3px;margin-right:7px;vertical-align:middle}
 .st-btn{font:inherit;font-weight:700;border:1px solid var(--navy);background:#fff;color:var(--navy);border-radius:9px;padding:9px 16px;min-height:44px;cursor:pointer}.st-btn:hover{background:var(--blue-soft)}details.st-full summary{cursor:pointer;color:var(--blue);padding:8px 0}details.st-full pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13.5px;line-height:1.6;background:var(--panel);border-radius:10px;padding:12px 14px;color:var(--text)}
 .st-toc{display:flex;flex-wrap:wrap;gap:8px}.st-toc a{border:1px solid var(--rule);border-radius:9px;padding:8px 13px;text-decoration:none;color:inherit;background:#fff}
-@media(max-width:760px){.st-tri{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.st-tri figure{flex:0 0 80%;scroll-snap-align:start}.st-go{grid-template-columns:1fr;gap:6px}.st-pr div{grid-template-columns:1fr;gap:2px}}</style></head>
+@media(max-width:760px){.st-tri,.st-ab{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.st-tri figure,.st-ab figure{flex:0 0 80%;scroll-snap-align:start}.st-go{grid-template-columns:1fr;gap:6px}.st-pr div{grid-template-columns:1fr;gap:2px}}</style></head>
 <body><nav class="top"><div class="row"><a class="logo" href="index.html">구조 먼저 그리기 <i>· 표정 편</i></a><div class="links"><a href="#how">읽는 법</a><a href="#list">그림 목록</a><a href="#make">직접 만들기</a></div></div></nav>
 <header class="hero"><div class="wrap"><h1>구조 분해 — 복잡한 표정에서 네 부품을 꺼낸다</h1><p class="lead">‘당황한 표정’이라고 쓰면 그림마다 다르게 나옵니다. 완성 그림을 네 부품으로 나누면 무엇을 적어야 할지 분명해집니다.</p><p class="byline">글 · 안상선 ((주)M-Robo 대표) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">저자 소개</a> · 2026-12-24 · v1.0</p></div></header>
 <section id="how"><div class="wrap"><h2>읽는 법</h2><p>그림마다 완성 그림, 구조만, 겹쳐 보기를 나란히 놓았습니다. 빨간 선이 눈썹, 파란 도형이 눈, 주황이 입입니다. 노란 점은 땀, 자주색은 홍조 같은 기호입니다.</p><ul class="st-key"><li><i style="background:#d92d20"></i>눈썹</li><li><i style="background:#2458d6"></i>눈</li><li><i style="background:#e8731a"></i>입</li><li><i style="background:#d99a00"></i>땀·시선</li><li><i style="background:#c026a3"></i>홍조</li><li><i style="background:#1f9d55"></i>안경</li><li><i style="background:#e0a100"></i>손</li><li><i style="background:#0f8f84"></i>얼굴 가운데와 눈 높이</li><li><i style="background:#8b98a5"></i>얼굴 겉선</li></ul><p class="muted" style="margin-top:12px">애니풍 표정의 값입니다. 부품의 자리는 앞머리에 가린 부분을 이어서 짐작했습니다.</p></div></section>
@@ -25,6 +25,7 @@ Character: Sia, an adult woman in her twenties, long straight jet-black hair, gr
 Eyes: wide, both irises shifted to the viewer&#x27;s right corner, avoiding eye contact.
 Mouth: a trembling wavy line, slightly open.
 Marks: strong blush with thin diagonal hatching across both cheeks and the nose, one sweat drop.
+Framing: close-up portrait, the head fills most of the picture, cropped at the upper chest; not a full-body picture.
 The blush is strongest on the two cheeks and fades over the nose.
 Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading. Plain off-white background.
 All characters are adults (women in their twenties unless stated) with adult faces and adult proportions of about 7 heads tall (horizontally longer eyes, a defined nose); never childlike.
@@ -41,6 +42,7 @@ Character: Haru, an adult woman in her twenties, long straight pink hair with na
 Eyebrows: inner ends lowered, outer ends raised, confident.
 Eyes: slightly narrowed, looking straight at the viewer.
 Mouth: closed-teeth grin, the corner on the viewer&#x27;s right raised a little higher.
+Framing: close-up portrait, the head fills most of the picture, cropped at the upper chest; not a full-body picture.
 The grin is clearly lopsided: one corner is much higher than the other.
 Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading. Plain off-white background.
 All characters are adults (women in their twenties unless stated) with adult faces and adult proportions of about 7 heads tall (horizontally longer eyes, a defined nose); never childlike.
@@ -57,6 +59,7 @@ Character: Moa, an adult woman in her twenties, long wavy ash-beige hair, white 
 Eyes: round and wide, tiny pinpoint irises surrounded by white.
 Eyebrows: thick black brows raised high above the glasses, inner ends up.
 Mouth and marks: open trembling rectangular mouth, one sweat drop on each side of the face.
+Framing: close-up portrait, the head fills most of the picture, cropped at the upper chest; not a full-body picture.
 The sweat drops sit on the temples near the hairline, not on the cheeks.
 Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading. Plain off-white background.
 All characters are adults (women in their twenties unless stated) with adult faces and adult proportions of about 7 heads tall (horizontally longer eyes, a defined nose); never childlike.
@@ -73,6 +76,7 @@ Character: Haru, an adult woman in her twenties, long straight pink hair with na
 Eyes: heavy flat upper eyelids covering the top half of the irises, unfocused gaze.
 Head: drooping to the viewer&#x27;s left by about 15 degrees.
 Mouth: tiny, slightly open, relaxed jaw.
+Framing: close-up portrait, the head fills most of the picture, cropped at the upper chest; not a full-body picture.
 The outer corners of both eyes droop downward, no sharp angle.
 Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading. Plain off-white background.
 All characters are adults (women in their twenties unless stated) with adult faces and adult proportions of about 7 heads tall (horizontally longer eyes, a defined nose); never childlike.
@@ -89,6 +93,7 @@ Character: Sia, an adult woman in her twenties, long straight jet-black hair, gr
 Eyes: happily closed, drawn as two upward arcs with short lashes at the outer corners.
 Mouth: open smile, flat upper edge and rounded lower edge.
 Marks: three short light pink hatch lines on each cheek.
+Framing: close-up portrait, the head fills most of the picture, cropped at the upper chest; not a full-body picture.
 The cheeks are gently raised, touching the lower line of the closed eyes.
 Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading. Plain off-white background.
 All characters are adults (women in their twenties unless stated) with adult faces and adult proportions of about 7 heads tall (horizontally longer eyes, a defined nose); never childlike.
@@ -105,11 +110,13 @@ Character: Haru, an adult woman in her twenties, long straight pink hair with na
 Hand: right hand at the chin, bent index finger under the lower lip, thumb below the jaw.
 Gaze: both eyes looking up to the viewer&#x27;s left, away from the viewer.
 Face: closed mouth pulled slightly to one side, one eyebrow raised higher.
+Framing: close-up portrait, the head fills most of the picture, cropped at the upper chest; not a full-body picture.
 The head is tilted slightly upward in the same direction as the gaze.
 Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading. Plain off-white background.
 All characters are adults (women in their twenties unless stated) with adult faces and adult proportions of about 7 heads tall (horizontally longer eyes, a defined nose); never childlike.
 Broadcast-safe everyday clothing exactly as described; correct hands with five fingers; not resembling any real person or famous character; no text, letters, numbers or logos in the image.</pre></details>
 <div class="st-ab"><figure><div class="wait">그림 준비 중</div><figcaption>A · 문장만 넣은 결과</figcaption></figure><figure><div class="wait">그림 준비 중</div><figcaption>B · 문장과 구조도를 함께 넣은 결과</figcaption></figure></div></div></section>
+
 <section id="make"><div class="wrap"><h2>직접 만들기</h2><ol><li>마음에 드는 그림의 구조도를 내려받습니다.</li><li>그림 생성 AI에 <b>구조도를 첫 번째</b>, <b>캐릭터 기준 그림을 두 번째</b>로 첨부합니다. 기준 그림은 이 저장소의 <a href="https://github.com/adminmrobo/drawing_lab_06/tree/main/assets/refs">assets/refs</a>에 있습니다.</li><li>B 프롬프트를 붙여 넣습니다. 내 캐릭터로 바꾸려면 Character로 시작하는 줄만 고칩니다.</li><li>나온 그림 위에 구조도를 겹쳐, 어긋난 곳을 하나만 골라 문장을 고칩니다.</li></ol><p>같은 문장도 결과가 매번 다릅니다. A와 B를 나란히 보면 구조도가 무엇을 붙잡아 주는지 확인할 수 있습니다.</p></div></section>
 <footer><div class="wrap"><p>구조 분해 방식은 18편 포즈 구조도에서 이어졌습니다. 자리는 자동 추출이 아니라 그림을 보고 직접 짚었습니다.</p><p>등장인물은 모두 성인입니다. 캐릭터 이름·설정·그림은 저작권자 안상선의 허락 없이 사용할 수 없습니다.</p><p><a href="index.html">목차로</a> · <a href="https://adminmrobo.github.io/drawing_lab_18/poses.html">18편 포즈 구조도</a> · <a href="https://github.com/adminmrobo/drawing_lab_06">저장소</a></p></div></footer>
 <script>document.addEventListener('click',function(e){var b=e.target.closest('[data-cp]');if(!b)return;var p=document.getElementById(b.dataset.cp),o=b.textContent;function ok(){b.textContent='복사했습니다';setTimeout(function(){b.textContent=o},1500)}function sel(){p.parentNode.open=true;var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='본문을 선택했습니다. 복사하세요'}navigator.clipboard?navigator.clipboard.writeText(p.textContent).then(ok,sel):sel()});</script>

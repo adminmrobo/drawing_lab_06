@@ -73,3 +73,5 @@ dict(id="think",key="st06_think",img="d4_1a",vb="80 40 420 630",name="생각하�
  fix=("시선은 위인데 고개는 거의 그대로라 눈만 움직인 것처럼 보입니다.","The head is tilted slightly upward in the same direction as the gaze."),
  to="하루로 옮기기",who=HARU+HOOD,ref="haru_anime_base.png",why="손과 턱이 떨어지거나 겹치지 않고 자연스럽게 닿는지 봅니다."),
 ]
+FR = {}
+for _i in ITEMS: _i["fr"] = FR.get(_i["id"], "Framing: close-up portrait, the head fills most of the picture, cropped at the upper chest; not a full-body picture.")
