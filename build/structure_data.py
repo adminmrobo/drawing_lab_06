@@ -54,7 +54,7 @@ dict(id="smirk",key="st06_smirk",img="d3_3a",vb="130 30 320 480",name="씩 웃�
  to="하루로 옮기기",who=HARU+HOOD,ref="haru_anime_base.png",why="밝은 인물에게서도 얄미운 자신감이 나오는지 봅니다."),
 dict(id="panic",key="st06_panic",img="m4_1a",vb="80 40 400 600",name="당황한 박사 — 콩알만 한 눈동자",lead="눈동자가 작아지고 눈썹이 안경 위로 치솟습니다.",**{"from":("04_unease.html","4부")},
  s=s3,n=[("눈동자 ÷ 눈 너비",f"{11/47:.2f}배","화면 왼쪽 눈으로 쟀습니다."),("눈썹 기울기",br((140,255),(192,215))+" (안쪽이 높음)",""),("입의 높이 ÷ 너비",f"{eh(M3)/ew(M3):.2f}배",""),("기호","땀 두 방울","")],
- pr=[("눈","흰자를 넓게, 눈동자를 점처럼 그립니다.","Eyes: round and wide, tiny pinpoint irises surrounded by white."),("눈썹","안쪽을 높이 올립니다.","Eyebrows: thick black brows raised high above the glasses, inner ends up."),("입과 기호","네모나게 벌리고 땀을 흘립니다.","Mouth and marks: open trembling rectangular mouth, one sweat drop on each side of the face.")],
+ pr=[("눈","흰자를 넓게, 눈동자를 점처럼 그립니다.","Eyes: round and wide, tiny pinpoint irises surrounded by white."),("눈썹","안쪽을 높이 올립니다.","Eyebrows: brows raised high above the eyes, inner ends up."),("입과 기호","네모나게 벌리고 땀을 흘립니다.","Mouth and marks: open trembling rectangular mouth, one sweat drop on each side of the face.")],
  fix=("땀이 볼 쪽에 있어 눈물처럼 보일 수 있습니다.","The sweat drops sit on the temples near the hairline, not on the cheeks."),
  to="모아로 옮기기",who=MOA+CARD,ref="moa_anime_base.png",why="눈이 큰 인물에서 작은 눈동자가 얼마나 강하게 보이는지 봅니다."),
 dict(id="sleepy",key="st06_sleepy",img="d5_1b",vb="120 40 340 510",name="졸린 모아 — 눈꺼풀이 반을 덮는다",lead="고개가 기울고 눈꺼풀이 내려옵니다.",**{"from":("05_body.html","5부")},
