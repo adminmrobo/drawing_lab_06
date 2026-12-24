@@ -25381,3 +25381,6 @@ Tên nhân vật, thiết lập và tranh không được sử dụng khi chưa 
 - 다시 만들기: `python3 build/runway.py` (원본 `build/runway_series.json`, 규칙 묶음 `docs/runway_rules.json`·`docs/RUNWAY_RULES.md`, 그림 요청문 `docs/runway_jobs.jsonl`). build.py로 목차를 다시 만든 뒤에는 한 번 더 돌린다.
 - 1관 통합 드로잉 규칙서: https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/runway_all.html
 - 외국어판: `runway.en.html` 등 6개 언어(원본 `build/runway_i18n.json`, 화면 글 `build/runway_ui.py`). 심사 결과는 `build/runway_series.json`의 judging·comments·final·actual.
+
+## 구조 분해 페이지
+완성 그림 6장을 구조로 분해해 겹쳐 보고, 프롬프트로 옮겨 다시 만드는 페이지: `structure.html` (`python3 build/structure_page.py`로 생성, `build.py`를 다시 돌린 뒤에는 이 파일도 다시 실행)
