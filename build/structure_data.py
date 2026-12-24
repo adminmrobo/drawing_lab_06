@@ -27,7 +27,7 @@ META = dict(repo="drawing_lab_06", series="구조 먼저 그리기 연구실 06 
  how="그림마다 완성 그림, 구조만, 겹쳐 보기를 나란히 놓았습니다. 빨간 선이 눈썹, 파란 도형이 눈, 주황이 입입니다. 노란 점은 땀, 자주색은 홍조 같은 기호입니다.",
  note="애니풍 표정의 값입니다. 부품의 자리는 앞머리에 가린 부분을 이어서 짐작했습니다.",
  key=[("con","눈썹"),("eye","눈"),("ten","입"),("sun","땀·시선"),("add","홍조"),("T","안경"),("RA","손"),("ln","얼굴 가운데와 눈 높이"),("out","얼굴 겉선")],
- guide_en="It is a facial expression map: red lines = eyebrows, blue shapes = eyes with filled blue irises, orange shape = mouth, golden dots = sweat drops, magenta hatching = blush, golden arrow = gaze direction, green = glasses, yellow = hand, teal = face center and eye level, gray = face outline.",foot=FT)
+ guide_en="It is a facial expression map: red lines = eyebrows, blue shapes = eyes with filled blue irises, orange shape = mouth, golden dots = sweat drops, magenta hatching = blush, golden arrow = gaze direction, yellow = hand, teal = face center and eye level, gray = face outline.",foot=FT)
 def br(a,b): return f"{abs(math.degrees(math.atan2(b[1]-a[1],b[0]-a[0]))):.0f}°"
 def hx(*ps): return [("poly",p,"eye",.16) for p in ps]
 A1=[(228,330),(253,305),(290,302),(308,318),(300,350),(253,349)];A2=[(383,332),(395,309),(426,302),(444,318),(426,349),(392,346)]
@@ -75,3 +75,17 @@ dict(id="think",key="st06_think",img="d4_1a",vb="80 40 420 630",name="생각하�
 ]
 FR = {}
 for _i in ITEMS: _i["fr"] = FR.get(_i["id"], "Framing: close-up portrait, the head fills most of the picture, cropped at the upper chest; not a full-body picture.")
+# 결과
+for _i in ITEMS:
+    if _i["id"] in ("panic", "think"): _i["g"] = [x for x in _i["s"] if not (x[0] == "path" and x[2] == "T")]  # 안경 없는 인물로 옮기므로 안경 선을 뺀다
+RES = {
+  'sleepy': ('B', '눈꺼풀이 눈동자의 위쪽을 덮고 바깥쪽 눈꼬리가 처져, 노려보는 느낌 없이 졸음만 남았습니다. 고개는 약 13도로 원래(17도)보다 조금 덜 기울었습니다. A는 요청문에 구도를 적지 않아 온몸이 나왔습니다. 구도 줄을 넣어 다시 만들고 있습니다.'),
+  'beam': ('B', '감은 눈이 위로 볼록한 선을 지켰습니다. 휜 정도는 너비의 약 0.23배로 원래 값(0.29배)보다 조금 완만합니다. 볼의 빗금도 세 줄씩 나왔습니다. A는 요청문에 구도를 적지 않아 온몸이 나왔습니다. 구도 줄을 넣어 다시 만들고 있습니다.'),
+}
+for _i in ITEMS: _i["res"] = RES.get(_i["id"])
+for _i in ITEMS:
+    if _i["id"] in ['sleepy', 'beam']: _i["frb"] = False
+FIT = {"sleepy":(102,403,290,68,553,312),"beam":(81,382,298,13,625,315)}
+OLD = {"shy":("st06_shy_try1","시아에게 없던 안경이 생겼습니다. 구조도를 설명하는 문장에 ‘초록은 안경’이라고 적어 두었는데, 구조도에 안경이 없어도 AI가 그 낱말을 따라 그린 것입니다. 이 문장을 빼고 다시 만들고 있습니다."),"panic":("st06_panic_try1","박사의 안경 선을 구조도에 그대로 두었더니 모아가 초록 안경을 썼습니다. 다른 인물에게 옮길 때는 그 인물에게 없는 것을 구조도에서 지워야 합니다. 작은 눈동자와 치솟은 눈썹은 잘 옮겨졌습니다.")}
+for _i in ITEMS: _i["fit"] = FIT.get(_i["id"]); _i["old"] = OLD.get(_i["id"])
+META["found"] = ["지금까지 배운 것","구조도를 설명하는 낱말도 그림이 됩니다. ‘초록은 안경’이라고 적었더니 안경이 없는 인물에게도 안경이 생겼습니다. 설명에는 그 구조도에 실제로 그린 것만 적습니다.","다른 인물에게 옮길 때는 원래 인물의 소품을 구조도에서 지웁니다. 표정은 눈썹, 눈, 입만으로도 충분히 옮겨집니다.","한 문장에 한 번씩만 만들어 본 결과입니다. 다시 만들면 달라질 수 있습니다."]

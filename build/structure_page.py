@@ -47,10 +47,12 @@ def svg(it, mode):
 END = """Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading. Plain off-white background.
 All characters are adults (women in their twenties unless stated) with adult faces and adult proportions of about 7 heads tall (horizontally longer eyes, a defined nose); never childlike.
 Broadcast-safe everyday clothing exactly as described; correct hands with five fingers; not resembling any real person or famous character; no text, letters, numbers or logos in the image."""
+NOTE = "The guide colors only label the parts: eyebrows, eyes and hair keep the character's own natural colors. Do not add glasses, accessories or hair strands that are not described below.\n"
 def prompt(it, guide):
-    g = "The FIRST attached image is a structure guide (colored lines on white). Follow its positions, angles, sizes and framing exactly, but do NOT draw the guide lines, dots or colors in the final picture. " + it.get("guide_en", META["guide_en"]) + "\n" if guide else ""
+    kept = guide and (META.get("v1") or it.get("frb") is False)  # 이미 만든 B는 그때 쓴 문장 그대로 보여 준다
+    g = "The FIRST attached image is a structure guide (colored lines on white). Follow its positions, angles, sizes and framing exactly, but do NOT draw the guide lines, dots or colors in the final picture. " + it.get("guide_en", META["guide_en"]) + "\n" + ("" if kept else NOTE) if guide else ""
     r = "the SECOND attached image" if guide else "the attached image"
-    return f"Illustration, vertical 2:3.\n{g}Character: {it['who']}. {"Match only the face and eye color of "+r+"; use the NEW hairstyle written here" if "HAIRSTYLE CHANGE" in it["who"] else "Match the face, hair, colors and accessories of "+r}; the clothes are as written here.\n" + "\n".join(f"{en}" for _, _, en in it["pr"]) + ("\n" + it["fr"] if it.get("fr") else "") + f"\n{it['fix'][1]}\n{END}"
+    return f"Illustration, vertical 2:3.\n{g}Character: {it['who']}. {"Match only the face and eye color of "+r+"; use the NEW hairstyle written here" if "HAIRSTYLE CHANGE" in it["who"] else "Match the face, hair, colors and accessories of "+r}; the clothes are as written here.\n" + "\n".join(f"{en}" for _, _, en in it["pr"]) + ("\n" + it["fr"] if it.get("fr") and not (kept and it.get("frb") is False) else "") + f"\n{it['fix'][1]}\n{END}"
 def result(it, s):
     k = f'{it["key"]}_{s}'; cap = {"a": "A · 문장만 넣은 결과", "b": "B · 문장과 구조도를 함께 넣은 결과"}[s]
     if os.path.exists(os.path.join(ROOT, "assets", "img", k + ".webp")):
@@ -62,11 +64,15 @@ def seen(it):
     if not r: return ""
     w = {"B": "B가 구조도에 더 가까움", "=": "A와 B가 비슷함", "A": "A가 나은 점이 있음"}[r[0]]
     return f'<div class="st-res"><p><b>{w}</b></p><p>{E(r[1])}</p></div>'
+def first(it):
+    o = it.get("old")
+    if not o: return ""
+    return f'<div class="st-old"><img src="assets/img/{o[0]}.webp" alt="{E(it["name"])} — 첫 번째 시도" width="600" height="900" loading="lazy"><div><h3>첫 번째 시도에서 배운 것</h3><p>{E(o[1])}</p></div></div>'
 def total():
     R = [i for i in ITEMS if i.get("res")]
     if not R: return ""
     return f'<section id="found"><div class="wrap"><h2>{E(META["found"][0])}</h2>' + "".join(f"<p>{E(x)}</p>" for x in META["found"][1:]) + "</div></section>"
-CSS = """.st-res{border-left:4px solid var(--teal);background:var(--teal-soft);border-radius:0 10px 10px 0;padding:12px 16px;margin:14px 0 0;max-width:760px}.st-res p{margin:0}.st-tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}.st-tri figure,.st-ab figure{margin:0;border:1px solid var(--rule);border-radius:12px;overflow:hidden;background:#fff}.st-tri svg{display:block;width:100%;height:auto}.st-tri figcaption,.st-ab figcaption{padding:7px 12px;font-size:14px;font-weight:700;border-top:1px solid var(--rule);color:var(--navy)}
+CSS = """.st-old{display:grid;grid-template-columns:200px minmax(0,1fr);gap:18px;align-items:center;margin-top:18px;max-width:760px;border:1px dashed var(--rule);border-radius:12px;padding:12px}.st-old img{width:100%;height:auto;border-radius:8px;display:block}.st-old h3{margin:0 0 6px}.st-old p{margin:0}@media(max-width:560px){.st-old{grid-template-columns:110px minmax(0,1fr)}}.st-res{border-left:4px solid var(--teal);background:var(--teal-soft);border-radius:0 10px 10px 0;padding:12px 16px;margin:14px 0 0;max-width:760px}.st-res p{margin:0}.st-tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}.st-tri figure,.st-ab figure{margin:0;border:1px solid var(--rule);border-radius:12px;overflow:hidden;background:#fff}.st-tri svg{display:block;width:100%;height:auto}.st-tri figcaption,.st-ab figcaption{padding:7px 12px;font-size:14px;font-weight:700;border-top:1px solid var(--rule);color:var(--navy)}
 .st-it{border-top:2px solid var(--rule);padding:34px 0 26px}.st-it h2{margin-bottom:4px}.st-go{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin-top:8px}.st-go h3{margin-top:10px}.st-n{list-style:none;margin:0;padding:0}.st-n li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;border-bottom:1px dashed var(--rule);padding:7px 0}.st-n b{font-variant-numeric:tabular-nums;color:var(--teal);white-space:nowrap}.st-n small{grid-column:1/-1;color:var(--muted)}
 .st-fix{background:var(--orange-soft);border-radius:12px;padding:14px 16px;margin:14px 0}.st-fix p{margin:0 0 6px}.st-fix code,.st-pr code{font-size:14px;line-height:1.6;overflow-wrap:anywhere;background:none;padding:0}.st-pr{margin:0}.st-pr div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;border-bottom:1px dashed var(--rule);padding:8px 0}.st-pr dt{font-weight:700;color:var(--navy)}.st-pr dd{margin:0}.st-pr dd code{display:block;color:var(--muted)}
 .st-ab{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.st-ab svg{display:block;width:100%;height:auto}.st-ab figure:has(.wait){align-self:start}.st-ab img{display:block;width:100%;height:auto}.st-ab .wait{aspect-ratio:2/1;display:grid;place-items:center;color:var(--muted);background:var(--panel)}.st-key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;margin:8px 0 0;padding:0;list-style:none}.st-key i{display:inline-block;width:24px;height:6px;border-radius:3px;margin-right:7px;vertical-align:middle}
@@ -92,7 +98,7 @@ def item(n, it):
 <h3>다시 만들기 — {E(it['to'])}</h3><p>{E(it['why'])}</p>
 <p><button class="st-btn" type="button" data-cp="{it['id']}-p">B 프롬프트 복사</button> &nbsp;<a href="assets/structure/{it['key']}_guide.png" download>구조도 내려받기</a></p>
 <details class="st-full"><summary>B 프롬프트 전체 보기</summary><pre id="{it['id']}-p" lang="en">{E(prompt(it,1))}</pre></details>
-<div class="st-ab">{result(it,'a')}{result(it,'b')}{check(it)}</div>{seen(it)}</div></section>"""
+<div class="st-ab">{result(it,'a')}{result(it,'b')}{check(it)}</div>{seen(it)}{first(it)}</div></section>"""
 def page():
     M = META; url = f"https://adminmrobo.github.io/{M['repo']}/"
     toc = "".join(f'<a href="#{it["id"]}">{i}. {E(it["name"])}</a>' for i, it in enumerate(ITEMS, 1))
