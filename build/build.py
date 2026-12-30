@@ -579,4 +579,5 @@ if __name__ == "__main__":
         build_part(P)
     build_practice()
     build_sheet()
+    import add_dolls; add_dolls.run()  # 인형으로 직접 돌려 보기
     print("built", len(PARTS) + 3, "pages")
