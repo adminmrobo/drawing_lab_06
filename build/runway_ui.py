@@ -69,7 +69,7 @@ U["ko"] = dict(
  dl="규칙 묶음 내려받기", next_toc="← 목차로", next_practice="실전 연습장", next_all="1관 통합 드로잉 규칙서 →",
  foot1="원리 출처: 이 편의 각 부 — {parts}. 이 장은 그 원리를 규칙 문장으로 다시 쓴 것으로, 원자료의 그림·문장·구성은 옮기지 않았습니다.",
  foot2="그림: GPT 이미지 모델로 만든 그림(1세트·2세트는 페이지에 실린 프롬프트 그대로). 표지는 16비트 RPG풍 픽셀아트입니다. 세기·축 값 등 규칙 속 숫자는 모두 예시값입니다.",
- foot3="등장인물은 모두 성인입니다({haru}·{sia}·{moa} 20대, {teacher} 30대 후반, {doctor} 성인 남성). 다른 작품의 캐릭터를 닮은 그림은 만들지 않습니다. 캐릭터 이름·설정·그림은 저작권자 안상선의 허락 없이 사용할 수 없습니다. 캐릭터 그림:",
+ foot3="등장인물은 모두 성인입니다({haru}·{sia}·{moa} 20대, {teacher} 20대 후반, {doctor} 성인 남성). 다른 작품의 캐릭터를 닮은 그림은 만들지 않습니다. 캐릭터 이름·설정·그림은 저작권자 안상선의 허락 없이 사용할 수 없습니다. 캐릭터 그림:",
  copy="복사", copied="복사했습니다", ph="그림 준비 중", lang_menu="언어",
 )
 U["en"] = dict(
@@ -127,7 +127,7 @@ U["en"] = dict(
  dl="Download the rule bundle", next_toc="← Back to contents", next_practice="Practice room", next_all="Hall 1 combined drawing rulebook →",
  foot1="Source of principles: each part of this series — {parts}. This chapter rewrites those principles as rule sentences; no pictures, text or structure from the original material were copied.",
  foot2="Pictures: made with a GPT image model (Sets 1 and 2 use exactly the prompts shown on this page). The cover is 16-bit RPG pixel art. All numbers in the rules (intensity, axis values, etc.) are example values.",
- foot3="All characters are adults ({haru}, {sia}, {moa} in their twenties; the {teacher} in her late thirties; the {doctor} an adult man). We do not make pictures resembling characters from other works. Character names, settings and pictures may not be used without permission from the copyright holder, Ahn Sangsun. Character art:",
+ foot3="All characters are adults ({haru}, {sia}, {moa} in their twenties; the {teacher} in her late twenties; the {doctor} an adult man). We do not make pictures resembling characters from other works. Character names, settings and pictures may not be used without permission from the copyright holder, Ahn Sangsun. Character art:",
  copy="Copy", copied="Copied", ph="Picture coming soon", lang_menu="Language",
 )
 U["zh"] = dict(
@@ -185,7 +185,7 @@ U["zh"] = dict(
  dl="下载规则包", next_toc="← 返回目录", next_practice="实战练习场", next_all="第1馆综合绘画规则书 →",
  foot1="原理出处：本系列各部 — {parts}。本章把这些原理改写成规则句，没有搬用原始资料的图片、文字和结构。",
  foot2="图片：用GPT图像模型生成（第1组、第2组使用本页所载提示词原文）。封面为16位RPG风像素画。规则中的数字（强度、轴值等）均为示例值。",
- foot3="所有角色都是成年人（{haru}、{sia}、{moa}二十多岁，{teacher}三十多岁后半，{doctor}为成年男性）。不制作与其他作品角色相似的图片。角色名称、设定和图片未经著作权人安相宣许可不得使用。角色图：",
+ foot3="所有角色都是成年人（{haru}、{sia}、{moa}二十多岁，{teacher}二十多岁后半，{doctor}为成年男性）。不制作与其他作品角色相似的图片。角色名称、设定和图片未经著作权人安相宣许可不得使用。角色图：",
  copy="复制", copied="已复制", ph="图片准备中", lang_menu="语言",
 )
 U["ja"] = dict(
@@ -243,7 +243,7 @@ U["ja"] = dict(
  dl="ルール一式をダウンロード", next_toc="← 目次へ", next_practice="実践練習場", next_all="1館 統合作画ルールブック →",
  foot1="原理の出典：このシリーズの各部 — {parts}。この章はその原理をルール文に書き直したもので、原資料の絵・文章・構成は写していません。",
  foot2="絵：GPT画像モデルで作成（第1・第2セットはこのページに載せたプロンプトそのまま）。表紙は16ビットRPG風ピクセルアートです。ルール内の数値（強さ・軸の値など）はすべて例です。",
- foot3="登場人物はすべて成人です（{haru}・{sia}・{moa}は20代、{teacher}は30代後半、{doctor}は成人男性）。他作品のキャラクターに似た絵は作りません。キャラクター名・設定・絵は著作権者アン・サンソンの許可なく使用できません。キャラクター画像：",
+ foot3="登場人物はすべて成人です（{haru}・{sia}・{moa}は20代、{teacher}は20代後半、{doctor}は成人男性）。他作品のキャラクターに似た絵は作りません。キャラクター名・設定・絵は著作権者アン・サンソンの許可なく使用できません。キャラクター画像：",
  copy="コピー", copied="コピーしました", ph="画像準備中", lang_menu="言語",
 )
 U["ru"] = dict(
@@ -301,7 +301,7 @@ U["ru"] = dict(
  dl="Скачать набор правил", next_toc="← К оглавлению", next_practice="Практикум", next_all="Сводный свод правил зала 1 →",
  foot1="Источник принципов: части этой серии — {parts}. Глава переписывает эти принципы в виде правил; рисунки, тексты и структура исходных материалов не копировались.",
  foot2="Рисунки сделаны моделью изображений GPT (наборы 1 и 2 — ровно по промптам на этой странице). Обложка — пиксель-арт в стиле 16-битных RPG. Все числа в правилах (сила, значения осей и т. п.) — примеры.",
- foot3="Все персонажи взрослые ({haru}, {sia}, {moa} — двадцать с небольшим; {teacher} — под сорок; {doctor} — взрослый мужчина). Мы не делаем рисунков, похожих на персонажей других произведений. Имена, образы и рисунки персонажей нельзя использовать без разрешения правообладателя Ан Сансона. Рисунки персонажей:",
+ foot3="Все персонажи взрослые ({haru}, {sia}, {moa} — двадцать с небольшим; {teacher} — под тридцать; {doctor} — взрослый мужчина). Мы не делаем рисунков, похожих на персонажей других произведений. Имена, образы и рисунки персонажей нельзя использовать без разрешения правообладателя Ан Сансона. Рисунки персонажей:",
  copy="Копировать", copied="Скопировано", ph="Рисунок готовится", lang_menu="Язык",
 )
 U["uz"] = dict(
@@ -359,7 +359,7 @@ U["uz"] = dict(
  dl="Qoidalar to‘plamini yuklab olish", next_toc="← Mundarijaga", next_practice="Amaliy mashg‘ulot xonasi", next_all="1-zal umumiy chizish qoidalari →",
  foot1="Tamoyillar manbasi: ushbu turkumning qismlari — {parts}. Bu bob o‘sha tamoyillarni qoida jumlalari sifatida qayta yozadi; asl materialning rasmlari, matni va tuzilishi ko‘chirilmagan.",
  foot2="Rasmlar GPT rasm modeli bilan yaratilgan (1- va 2-to‘plamlar aynan shu sahifadagi promptlar bilan). Muqova — 16-bitli RPG uslubidagi piksel-art. Qoidalardagi barcha raqamlar (kuch, o‘q qiymatlari va h.k.) — misol.",
- foot3="Barcha qahramonlar kattalar ({haru}, {sia}, {moa} — yigirma yoshlarda; {teacher} — o‘ttiz yoshlarning oxirida; {doctor} — katta yoshli erkak). Boshqa asarlar qahramonlariga o‘xshash rasm chizmaymiz. Qahramonlar nomi, tavsifi va rasmlaridan mualliflik huquqi egasi An Sangsonning ruxsatisiz foydalanib bo‘lmaydi. Qahramon rasmlari:",
+ foot3="Barcha qahramonlar kattalar ({haru}, {sia}, {moa} — yigirma yoshlarda; {teacher} — yigirma yoshlarning oxirida; {doctor} — katta yoshli erkak). Boshqa asarlar qahramonlariga o‘xshash rasm chizmaymiz. Qahramonlar nomi, tavsifi va rasmlaridan mualliflik huquqi egasi An Sangsonning ruxsatisiz foydalanib bo‘lmaydi. Qahramon rasmlari:",
  copy="Nusxalash", copied="Nusxalandi", ph="Rasm tayyorlanmoqda", lang_menu="Til",
 )
 U["vi"] = dict(
@@ -417,7 +417,7 @@ U["vi"] = dict(
  dl="Tải bộ quy tắc", next_toc="← Về mục lục", next_practice="Phòng luyện tập", next_all="Sổ quy tắc vẽ tổng hợp Sảnh 1 →",
  foot1="Nguồn nguyên lý: các phần của loạt bài này — {parts}. Chương này viết lại các nguyên lý đó thành câu quy tắc; không sao chép tranh, câu chữ hay bố cục của tài liệu gốc.",
  foot2="Tranh: tạo bằng mô hình ảnh GPT (bộ 1 và bộ 2 dùng đúng prompt in trên trang). Ảnh bìa là pixel art kiểu RPG 16-bit. Mọi con số trong quy tắc (cường độ, giá trị trục…) đều là ví dụ.",
- foot3="Mọi nhân vật đều là người trưởng thành ({haru}, {sia}, {moa} ở tuổi đôi mươi; {teacher} cuối tuổi ba mươi; {doctor} là nam giới trưởng thành). Chúng tôi không vẽ tranh giống nhân vật của tác phẩm khác. Tên, thiết lập và hình ảnh nhân vật không được dùng khi chưa có sự cho phép của chủ sở hữu bản quyền Ahn Sangsun. Hình nhân vật:",
+ foot3="Mọi nhân vật đều là người trưởng thành ({haru}, {sia}, {moa} ở tuổi đôi mươi; {teacher} cuối tuổi hai mươi; {doctor} là nam giới trưởng thành). Chúng tôi không vẽ tranh giống nhân vật của tác phẩm khác. Tên, thiết lập và hình ảnh nhân vật không được dùng khi chưa có sự cho phép của chủ sở hữu bản quyền Ahn Sangsun. Hình nhân vật:",
  copy="Sao chép", copied="Đã sao chép", ph="Đang chuẩn bị tranh", lang_menu="Ngôn ngữ",
 )
 for l in LANGS:

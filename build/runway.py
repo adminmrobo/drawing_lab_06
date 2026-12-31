@@ -56,7 +56,7 @@ def cover_prompt():
         f"Layout: a white fashion runway runs from the back to the front of the room ({S['stage_en']}). Three adult women models walk on it: "
         "Haru (pink hair with exactly two round buns and one navy streak in the bangs), Sia (long jet-black hair, no accessories), "
         "Moa (ash-beige hair, white frilled headband, white ribbon over her left ear). Each holds up a small blank card.",
-        "Right side: a judges' table with three small judges seen from behind and the Drawing Teacher (woman in her late thirties, dark navy bob, "
+        "Right side: a judges' table with three small judges seen from behind and the Drawing Teacher (woman in her late twenties, dark navy bob, "
         "yellow pencil behind her right ear, gray work shirt). Left side: the Professor (adult man, dark hair with a white streak, thick eyebrows, round glasses), "
         "an abacus robot and a small fruit-fly researcher watching.",
         "Faces and hands in the central safe area. No text, letters, numbers or logos anywhere. All people are adults; no school uniforms; not resembling any famous character."])
