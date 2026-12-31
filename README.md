@@ -60,7 +60,7 @@ Genspark로 만든 그림 138장을 모두 넣었습니다(`assets/img/`, 목록
 - 자주 어긋난 곳: 홍조 빗금 선은 거의 그려지지 않고 홍조 농도로 대신됨 · 실사 요청 1장이 반실사로 나옴 · 쓰러진 얼굴이 만화식 '><' 눈으로 나옴 · 'no bottles'를 적어도 배경에 술병이 나옴 · 기사 조끼가 빠진 그림이 몇 장.
 - 요청문: `docs/image_requests/`(대화 27개, `checklist.csv`)와 zip 4개(표지와 본문 38 · 직접 만들기 42 · 연습 과제 42 · 실패와 고친 그림 16).
 
-- 인형으로 직접 돌려 보기: 1~7부 끝에 그 부의 표정이나 자세를 한 일곱 인형을 두고 [캐릭터 엔진](https://adminmrobo.github.io/drawing_lab_engine_part01/)의 같은 장면으로 연결합니다(한국어판). 자료 `build/dolls.json`, 그림 `assets/dolls/`, 넣는 코드 `build/add_dolls.py`
+- 인형으로 직접 돌려 보기: 1~7부 끝에 그 부의 표정이나 자세를 한 일곱 인형을 두고 [캐릭터 엔진](https://adminmrobo.github.io/drawing_lab_engine_part01/)의 같은 장면으로 연결합니다(한국어판과 여섯 외국어판). 자료 `build/dolls.json`, 그림 `assets/dolls/`, 넣는 코드 `build/add_dolls.py`
 
 ## 빌드와 점검
 ```
