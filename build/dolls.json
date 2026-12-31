@@ -52,7 +52,33 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "A surprised face. The eyebrows are up, the eyes are wide and the mouth is open.",
+    "In the Expression panel, open \"Adjust one by one\" and set only the mouth's \"Open\" to 0. Check whether surprise remains in the eyes and eyebrows."
+   ],
+   "zh": [
+    "惊讶的脸。眉毛上扬，眼睛睁大，嘴张开。",
+    "在表情面板的“逐项调整”中，只把嘴的“张开”降到 0。确认仅凭眼睛和眉毛是否仍有惊讶感。"
+   ],
+   "ja": [
+    "驚いた顔です。眉が上がり、目が大きくなり、口が開いています。",
+    "表情の操作パネルの「一つずつ調節する」で、口の「開き」だけを0にしてみてください。目と眉だけでも驚きが残るか確かめます。"
+   ],
+   "uz": [
+    "Hayratli yuz. Qoshlar koʻtarilgan, koʻzlar kattalashgan, ogʻiz ochilgan.",
+    "Ifoda panelidagi «Birma-bir sozlash»da faqat ogʻiz «Ochilishi»ni 0 ga tushiring. Hayrat koʻz va qoshlarda qoladimi, tekshiring."
+   ],
+   "ru": [
+    "Удивлённое лицо. Брови подняты, глаза широко раскрыты, рот открыт.",
+    "На панели выражения в «Настроить по отдельности» уменьшите до 0 только «Открытие» рта. Осталось ли удивление в глазах и бровях?"
+   ],
+   "vi": [
+    "Khuôn mặt ngạc nhiên. Lông mày nhướng lên, mắt mở to, miệng há ra.",
+    "Trong bảng biểu cảm, mục \"Chỉnh từng phần\", chỉ giảm \"Độ mở\" của miệng về 0. Kiểm tra xem chỉ mắt và lông mày có còn vẻ ngạc nhiên không."
+   ]
+  }
  },
  "02_love.html": {
   "see": "토라진 얼굴입니다. 눈썹은 안쪽이 내려가 화난 듯하지만, 눈은 크게 부릅뜨지 않았습니다.",
@@ -107,7 +133,33 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "A pouting face. The inner eyebrows are down as in anger, but the eyes are not wide and glaring.",
+    "Switch between \"Pouting\" and \"Anger\" and compare the eyebrows and mouth."
+   ],
+   "zh": [
+    "赌气的脸。眉毛内侧下压像在生气，但眼睛没有瞪大。",
+    "交替点击“赌气”和“愤怒”，比较眉毛和嘴的不同。"
+   ],
+   "ja": [
+    "すねた顔です。眉の内側が下がって怒ったようですが、目は大きく見開いていません。",
+    "表情で「すねる」と「怒り」を交互に押し、眉と口の違いを比べてください。"
+   ],
+   "uz": [
+    "Arazlagan yuz. Qoshlarning ichi gʻazabdagidek tushgan, lekin koʻzlar katta ochilib tikilmagan.",
+    "«Arazlash» va «Gʻazab»ni navbatma-navbat bosib, qosh va ogʻizni solishtiring."
+   ],
+   "ru": [
+    "Надутое лицо. Брови сведены вниз, как в гневе, но глаза не вытаращены.",
+    "Переключайте «Надутость» и «Гнев» и сравните брови и рот."
+   ],
+   "vi": [
+    "Khuôn mặt dỗi. Đầu trong lông mày hạ như đang giận, nhưng mắt không trừng to.",
+    "Bấm luân phiên \"Dỗi\" và \"Giận\" để so sánh lông mày và miệng."
+   ]
+  }
  },
  "03_trust.html": {
   "see": "뿌듯한 얼굴입니다. 입은 조금만 움직이고 눈꺼풀이 내려왔습니다. 모아는 눈을 감고 웃습니다.",
@@ -162,7 +214,33 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "A proud face. The mouth moves only a little and the eyelids are lowered. Moa smiles with closed eyes.",
+    "Raise \"Strength\" slowly from 0% to 130% and see which part you notice first."
+   ],
+   "zh": [
+    "得意的脸。嘴只动了一点，眼睑下垂。茉雅闭着眼微笑。",
+    "把“强度”从 0% 慢慢升到 130%，看哪个部位最先引起注意。"
+   ],
+   "ja": [
+    "誇らしげな顔です。口は少しだけ動き、まぶたが下がっています。モアは目を閉じて笑います。",
+    "「強さ」を0%から130%までゆっくり上げ、どの部分が先に目に入るか見てください。"
+   ],
+   "uz": [
+    "Gʻururli yuz. Ogʻiz ozgina qimirlagan, qovoqlar tushgan. Moa koʻzini yumib jilmayadi.",
+    "«Kuchi»ni 0% dan 130% gacha sekin oshirib, qaysi qism birinchi koʻzga tashlanishini koʻring."
+   ],
+   "ru": [
+    "Гордое лицо. Рот почти не изменился, веки опущены. Моа улыбается с закрытыми глазами.",
+    "Медленно поднимайте «Силу» от 0% до 130% и смотрите, что заметнее сначала."
+   ],
+   "vi": [
+    "Khuôn mặt tự hào. Miệng chỉ hơi động, mí mắt hạ xuống. Moa nhắm mắt mỉm cười.",
+    "Tăng từ từ \"Cường độ\" từ 0% đến 130% và xem bộ phận nào nổi bật trước."
+   ]
+  }
  },
  "04_unease.html": {
   "see": "당황한 얼굴입니다. 눈썹이 눈에서 멀어지고 입이 물결처럼 떨립니다. 땀방울 같은 기호는 인형에 없습니다.",
@@ -217,7 +295,33 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "A flustered face. The eyebrows move away from the eyes and the mouth trembles like a wave. Marks such as sweat drops are not on the doll.",
+    "In \"Adjust one by one\", move \"Gaze left/right\" and see how looking away reads."
+   ],
+   "zh": [
+    "慌张的脸。眉毛离开眼睛，嘴像波浪般颤抖。人偶上没有汗滴之类的符号。",
+    "在“逐项调整”中移动“视线左右”，看回避视线会给人什么感觉。"
+   ],
+   "ja": [
+    "うろたえた顔です。眉が目から離れ、口が波のように震えます。汗のような記号は人形にはありません。",
+    "「一つずつ調節する」で「視線 左右」を動かし、目をそらすとどう読めるか見てください。"
+   ],
+   "uz": [
+    "Sarosimadagi yuz. Qoshlar koʻzdan uzoqlashgan, ogʻiz toʻlqindek titraydi. Ter tomchisi kabi belgilar qoʻgʻirchoqda yoʻq.",
+    "«Birma-bir sozlash»da «Nigoh chap/oʻng»ni surib, koʻzni olib qochish qanday koʻrinishini kuzating."
+   ],
+   "ru": [
+    "Растерянное лицо. Брови поднялись над глазами, рот дрожит волной. Капель пота и других значков у куклы нет.",
+    "В «Настроить по отдельности» двигайте «Взгляд влево/вправо» и посмотрите, как читается отведённый взгляд."
+   ],
+   "vi": [
+    "Khuôn mặt bối rối. Lông mày rời xa mắt, miệng run như gợn sóng. Búp bê không có ký hiệu như giọt mồ hôi.",
+    "Ở \"Chỉnh từng phần\", kéo \"Nhìn trái/phải\" và xem ánh mắt lảng đi gợi cảm giác gì."
+   ]
+  }
  },
  "05_body.html": {
   "see": "졸린 얼굴입니다. 위 눈꺼풀이 내려오고 고개가 기울었습니다.",
@@ -272,7 +376,33 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "A sleepy face. The upper eyelids are lowered and the head is tilted.",
+    "Raise \"Left eye open\" and \"Right eye open\" little by little and find where the face stops looking sleepy."
+   ],
+   "zh": [
+    "困倦的脸。上眼睑下垂，头歪着。",
+    "一点点提高“左眼睁开”和“右眼睁开”，找出从哪里开始不再显得困。"
+   ],
+   "ja": [
+    "眠い顔です。上まぶたが下がり、首が傾いています。",
+    "「左目の開き」と「右目の開き」を少しずつ上げ、どこから眠そうに見えなくなるか探してください。"
+   ],
+   "uz": [
+    "Uyquli yuz. Yuqori qovoqlar tushgan, bosh yonga egilgan.",
+    "«Chap koʻz ochiqligi» va «Oʻng koʻz ochiqligi»ni oz-ozdan oshirib, qachondan uyquli koʻrinmasligini toping."
+   ],
+   "ru": [
+    "Сонное лицо. Верхние веки опущены, голова наклонена.",
+    "Понемногу поднимайте «Левый глаз открыт» и «Правый глаз открыт» и найдите, где сонливость пропадает."
+   ],
+   "vi": [
+    "Khuôn mặt buồn ngủ. Mí trên sụp xuống, đầu nghiêng.",
+    "Tăng dần \"Độ mở mắt trái\" và \"Độ mở mắt phải\", tìm mức mà khuôn mặt hết vẻ buồn ngủ."
+   ]
+  }
  },
  "06_drama.html": {
   "see": "충격을 받은 얼굴입니다. 눈동자가 작아지고 얼굴 위쪽에 그늘이 졌습니다.",
@@ -327,7 +457,33 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "A shocked face. The irises are small and a shadow falls over the upper face.",
+    "In \"Adjust one by one\", set \"Shadow on face\" to 0 and check what the shadow was doing."
+   ],
+   "zh": [
+    "震惊的脸。瞳孔缩小，脸上半部有阴影。",
+    "在“逐项调整”中把“脸部阴影”降到 0，确认阴影的作用。"
+   ],
+   "ja": [
+    "ショックを受けた顔です。瞳が小さくなり、顔の上のほうに影が落ちています。",
+    "「一つずつ調節する」で「顔の影」を0にし、影の働きを確かめてください。"
+   ],
+   "uz": [
+    "Shok holatidagi yuz. Qorachiqlar kichraygan, yuzning yuqorisiga soya tushgan.",
+    "«Birma-bir sozlash»da «Yuzdagi soya»ni 0 ga tushirib, soyaning vazifasini tekshiring."
+   ],
+   "ru": [
+    "Потрясённое лицо. Радужки сузились, на верх лица легла тень.",
+    "В «Настроить по отдельности» уберите «Тень на лице» до 0 и проверьте, что она давала."
+   ],
+   "vi": [
+    "Khuôn mặt sốc. Tròng mắt nhỏ lại, phần trên khuôn mặt phủ bóng.",
+    "Ở \"Chỉnh từng phần\", giảm \"Bóng trên mặt\" về 0 để thấy bóng có tác dụng gì."
+   ]
+  }
  },
  "07_ai_faces.html": {
   "see": "생각하는 얼굴입니다. 두 눈썹의 높이가 조금 다릅니다.",
@@ -382,6 +538,32 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "A thinking face. The two eyebrows are at slightly different heights.",
+    "Read the part marked in the Expression color in the text below. It names the emotion and the shapes of eyebrows, eyes and mouth."
+   ],
+   "zh": [
+    "思考的脸。两条眉毛的高度略有不同。",
+    "阅读下方文字中以表情颜色标出的部分。里面写着情绪名称以及眉、眼、嘴的形状。"
+   ],
+   "ja": [
+    "考えている顔です。左右の眉の高さが少し違います。",
+    "下の文で表情の色が付いた部分を読んでみてください。感情の名前と一緒に、眉・目・口の形が書かれています。"
+   ],
+   "uz": [
+    "Oʻylayotgan yuz. Ikki qosh balandligi biroz farq qiladi.",
+    "Pastdagi matnda ifoda rangi bilan belgilangan qismni oʻqing. Unda hissiyot nomi bilan birga qosh, koʻz va ogʻiz shakli yozilgan."
+   ],
+   "ru": [
+    "Задумчивое лицо. Брови на немного разной высоте.",
+    "Прочитайте в тексте ниже часть, выделенную цветом выражения. Там названы эмоция и форма бровей, глаз и рта."
+   ],
+   "vi": [
+    "Khuôn mặt suy nghĩ. Hai lông mày cao thấp hơi khác nhau.",
+    "Hãy đọc phần được tô màu biểu cảm trong câu bên dưới. Ở đó ghi tên cảm xúc cùng hình dạng lông mày, mắt, miệng."
+   ]
+  }
  }
 }
