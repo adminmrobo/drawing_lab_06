@@ -316,7 +316,7 @@ var FAIL8=[1,1,1,2,3,3,4,3];
 var FAILWHY8=['His nomi bor edi, lekin qoshlar, ko\'zlar va lab bo\'yicha ko\'rsatma yo\'q edi, shuning uchun to\'rt karta bir xil tabassumga aylandi.','Ishonch, lekin ko\'zlari ham keng kulgan.','Qoshlar orasidagi bitta ajin jiddiylikni g\'azabga aylantirdi.','His yo\'nalishi to\'g\'ri, lekin kuchi juda katta bo\'lib, ho\'ngrab yig\'lashga aylandi.','Uyalishning qizarish belgisi tushib qolgan.','Yashirin his-tuyg\'uning belgisi (tebranuvchi nigoh · ter) tushib qolgan.','Ifoda to\'g\'ri, lekin lenta o\'rni va bosh bandi almashgan.','Qisqa ter tomchisi bo\'lgani uchun, u asabiylik sifatida o\'qildi.'];
 P.p8_check=function(h){var c=ctl(h),sel=c.querySelector('select');h.innerHTML='';var list=document.createElement('div');list.style.cssText='display:flex;flex-direction:column;gap:6px';h.appendChild(list);var done=0;
   function build(){list.innerHTML='';done=0;CHECK8.forEach(function(t,i){var b=document.createElement('button');b.type='button';b.className='btn';b.style.textAlign='left';b.textContent=t;b.addEventListener('click',function(){press(i,b);});list.appendChild(b);});out(h).innerHTML='Tekshiruv ro\'yxatini <b>yuqoridan</b> bosib ko\'ring.';}
-  function press(i,b){var f=+sel.value,at=FAIL8[f];if(i!==done){out(h).innerHTML='Tartib bo\'yicha! Avval <b>'+CHECK8[done].split(' — ')[0]+'</b>ga qarang. His\'dan doimiy qiymatgacha bo\'lgan tartib.';return;}
+  function press(i,b){var f=+sel.value,at=FAIL8[f];if(done>=99)return;if(i!==done){out(h).innerHTML='Tartib bo\'yicha! Avval <b>'+CHECK8[done].split(' — ')[0]+'</b>ga qarang. His\'dan doimiy qiymatgacha bo\'lgan tartib.';return;}
     if(i<at){b.style.borderColor=C.green;b.style.background='#ecf7ef';b.textContent=CHECK8[i]+' — O\'tdi';done++;out(h).innerHTML=CHECK8[i].split(' — ')[0]+' O\'tdi. Keyingi bandga o\'ting.';}
     else{b.style.borderColor=C.red;b.style.background='#fdeceb';b.textContent=CHECK8[i]+' — Shu yerda to\'xtadi';done=99;out(h).innerHTML='<b>'+CHECK8[i].split(' — ')[0]+'</b>da birinchi marta to\'xtadi: '+FAILWHY8[f]+' Quyidagi muvaffaqiyatsiz karta f'+(f+1)+'da tuzatiladigan qismga qarang.';}}
   sel.addEventListener('change',build);build();};
@@ -399,12 +399,12 @@ document.addEventListener('click',function(e){var b=e.target.closest&&e.target.c
   if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){b.textContent='Nusxalandi';},function(){b.textContent='O\'zingiz tanlab nusxalang';});else b.textContent='O\'zingiz tanlab nusxalang';});
 /* ===================== 퀴즈·지식 색인·꾸러미 ===================== */
 function quiz(q){var ans=+q.getAttribute('data-ans');var fb=q.querySelector('.fb');var OK=q.querySelector('.qok'),NO=q.querySelector('.qno');q.querySelectorAll('.opts button').forEach(function(b,i){b.addEventListener('click',function(){q.querySelectorAll('.opts button').forEach(function(x){x.classList.remove('ok','no');});b.classList.add(i===ans?'ok':'no');fb.innerHTML=i===ans?'⭕ '+OK.innerHTML:'❌ '+NO.innerHTML;});});}
-function kg(){var raw=document.getElementById('kg-raw');var mount=document.getElementById('kg-mount');if(!raw||!mount)return;var K=JSON.parse(raw.textContent);
+function kg(){var raw=document.getElementById('kg-raw');var mount=document.getElementById('kg-mount');if(!raw||!mount)return;var K=JSON.parse(raw.textContent);var LG=(document.documentElement.lang||'ko').slice(0,2);function tx(o){o=o||{};return o[LG]||o.en||o.ko||'';}
   mount.innerHTML='<input class="kg-search" type="search"><div class="kg-list"></div>';var list=mount.querySelector('.kg-list'),inp=mount.querySelector('input');inp.placeholder='Tushunchani toping (masalan: qoshlar, qizarish, aralashtirish)';inp.setAttribute('aria-label','Bilim indeksi bo\'yicha qidirish');
   var TY={Concept:'Tushuncha',Method:'Usul',Analogy:'Metafora',Application:'Foydalanish',OpenQuestion:'Ochiq savol'};var pre=document.body.getAttribute('data-root')||'';
-  function render(){var qv=inp.value.trim().toLowerCase();list.innerHTML=K.nodes.filter(function(n){return !qv||(n.label.ko+' '+n.label.en+' '+n.definition.ko).toLowerCase().indexOf(qv)>=0;}).map(function(n){
-    var nb=K.edges.filter(function(e){return e.s===n.id||e.o===n.id;}).map(function(e){var o=e.s===n.id?e.o:e.s;var m=K.nodes.filter(function(x){return x.id===o;})[0];return m?m.label.ko:'';}).filter(Boolean);
-    return '<div class="kg-item"><span class="t">'+(TY[n.type]||n.type)+'</span><b>'+n.label.ko+'</b><span class="muted">'+n.label.en+'</span><div>'+n.definition.ko+'</div>'+(nb.length?'<div class="muted" style="font-size:12.5px">Qo\'shni: '+nb.join(', ')+'</div>':'')+'<a href="'+pre+n.page+n.anchor+'">Tushuntirishni ko\'rish →</a></div>';}).join('');}
+  function render(){var qv=inp.value.trim().toLowerCase();list.innerHTML=K.nodes.filter(function(n){return !qv||(n.label.ko+' '+n.label.en+' '+tx(n.label)+' '+tx(n.definition)).toLowerCase().indexOf(qv)>=0;}).map(function(n){
+    var nb=K.edges.filter(function(e){return e.s===n.id||e.o===n.id;}).map(function(e){var o=e.s===n.id?e.o:e.s;var m=K.nodes.filter(function(x){return x.id===o;})[0];return m?tx(m.label):'';}).filter(Boolean);
+    return '<div class="kg-item"><span class="t">'+(TY[n.type]||n.type)+'</span><b>'+tx(n.label)+'</b><span class="muted">'+(tx(n.label)===n.label.en?'':n.label.en)+'</span><div>'+tx(n.definition)+'</div>'+(nb.length?'<div class="muted" style="font-size:12.5px">Qo\'shni: '+nb.join(', ')+'</div>':'')+'<a href="'+pre+n.page+n.anchor+'">Tushuntirishni ko\'rish →</a></div>';}).join('');}
   inp.addEventListener('input',render);render();var ex=document.getElementById('export-mount');if(!ex)return;
   ex.innerHTML='<div class="exp-btns"><button class="btn" data-x="json">kg.json</button><button class="btn" data-x="ld">JSON-LD</button><button class="btn" data-x="ttl">Turtle (Protégé)</button><button class="btn" data-x="csv">CSV (Neo4j·Gephi)</button><button class="btn" data-x="bib">BibTeX</button><button class="btn" data-x="ris">RIS</button></div>';
   function dl(name,text,type){var b=new Blob([text],{type:type||'text/plain'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);}
@@ -421,4 +421,35 @@ function boot(){document.querySelectorAll('[data-panel]').forEach(function(h){va
   document.querySelectorAll('.quiz').forEach(quiz);kg();practice();
   var pr=document.getElementById('prog');if(pr)window.addEventListener('scroll',function(){var d=document.documentElement;pr.style.width=(100*d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight))+'%';},{passive:true});}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+})();
+
+/* ---------- 외국어판: 그림 안 글자가 상자·옆 글자·그림 밖으로 넘치면 글자 크기만 줄인다 ---------- */
+(function(){
+  var T=0;
+  function bb(e){try{return e.getBBox();}catch(x){return null;}}
+  function shrink(t,k){var b=+t.dataset.fs0||parseFloat(getComputedStyle(t).fontSize)||12;t.dataset.fs0=b;var c=parseFloat(t.style.fontSize)||b;t.style.fontSize=Math.max(b*0.55,c*k).toFixed(2)+'px';}
+  function one(svg){
+    var vb=svg.viewBox&&svg.viewBox.baseVal;if(!vb||!vb.width||!svg.getClientRects().length)return;
+    var ts=[].slice.call(svg.querySelectorAll('text')).filter(function(t){return !t.closest('[transform],defs')&&t.textContent.trim().length>1;});if(!ts.length)return;
+    var rs=[].slice.call(svg.querySelectorAll('rect')).filter(function(r){return !r.closest('[transform],defs');}).map(bb).filter(function(r){return r&&r.width>24&&r.height>12&&r.height<90&&r.width<vb.width*0.8;});
+    ts.forEach(function(t){t.style.fontSize='';
+      var b=bb(t);if(!b||!b.width)return;
+      var L=vb.x+2,R=vb.x+vb.width-2,an=getComputedStyle(t).textAnchor,x=an==='middle'?b.x+b.width/2:an==='end'?b.x+b.width:b.x;
+      var room=an==='middle'?2*Math.min(x-L,R-x):an==='end'?x-L:R-x;if(room>20&&b.width>room)shrink(t,room/b.width);
+      b=bb(t);var cy=b.y+b.height/2;
+      rs.forEach(function(r){if(cy<r.y||cy>r.y+r.height||x<r.x-1||x>r.x+r.width+1)return;if(an!=='middle'&&b.width>r.width*2.2)return;
+        var w=an==='middle'?2*Math.min(x-r.x,r.x+r.width-x)-4:an==='end'?x-r.x-3:r.x+r.width-x-3;
+        if(w>r.width*0.5&&b.width>w){shrink(t,w/b.width);b=bb(t);}});
+    });
+    for(var n=0;n<3;n++){var B=ts.map(bb),hit=false;
+      for(var i=0;i<ts.length;i++)for(var j=i+1;j<ts.length;j++){var p=B[i],q=B[j];if(!p||!q)continue;
+        var oy=Math.min(p.y+p.height,q.y+q.height)-Math.max(p.y,q.y),ox=Math.min(p.x+p.width,q.x+q.width)-Math.max(p.x,q.x);
+        if(oy>Math.min(p.height,q.height)*0.5&&ox>-4&&ox<Math.min(p.width,q.width)*0.9){var k=Math.max(0.7,1-(ox+6)/(p.width+q.width));shrink(ts[i],k);shrink(ts[j],k);B[i]=bb(ts[i]);B[j]=bb(ts[j]);hit=true;}}
+      if(!hit)break;}
+  }
+  function run(){T=0;document.querySelectorAll('svg[viewBox]').forEach(function(s){if(s.querySelector('text'))one(s);});}
+  function ask(){if(!T)T=requestAnimationFrame(run);}
+  ['input','change','click'].forEach(function(e){document.addEventListener(e,ask);});
+  window.addEventListener('load',function(){ask();setTimeout(ask,400);});if(document.fonts&&document.fonts.ready)document.fonts.ready.then(ask);
+  if('IntersectionObserver' in window)document.addEventListener('DOMContentLoaded',function(){var o=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting;}))ask();});document.querySelectorAll('.panel,.scene').forEach(function(p){o.observe(p);});});
 })();

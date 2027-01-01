@@ -255,3 +255,5 @@ nav.top .i18n-pick select{max-width:34vw}
 @media print{nav.top,#prog,footer,.tbtns,.noprint,.hero .byline{display:none!important}body{background:#fff}.wrap{max-width:none;padding:0}
  .tsheet{grid-template-columns:repeat(4,1fr);gap:6px}.tcut{padding:4px}.trow{font-size:10.5px;min-height:20px;padding:3px 1px}.trow b{flex-basis:52px;font-size:10px}
  @page{size:A4 landscape;margin:10mm}}
+
+.kg-item,.kg-item div{overflow-wrap:anywhere}

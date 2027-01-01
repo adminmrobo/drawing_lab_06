@@ -143,7 +143,7 @@ var FAIL8=[1,1,1,2,3,3,4,3];
 var FAILWHY8=['감정 이름은 있었지만 눈썹·눈·입 지시가 없어 네 장이 같은 미소가 됐습니다.','자신감인데 눈까지 활짝 웃었습니다.','미간 주름 하나가 진지함을 화로 바꿨습니다.','감정 방향은 맞지만 세기가 너무 커서 엉엉 울기가 됐습니다.','쑥스러움의 홍조 기호가 빠졌습니다.','숨기는 마음의 신호(흔들리는 시선·땀)가 빠졌습니다.','표정은 맞았지만 리본 자리와 머리띠가 바뀌었습니다.','땀이 짧은 방울이라 긴장으로 읽혔습니다.'];
 P.p8_check=function(h){var c=ctl(h),sel=c.querySelector('select');h.innerHTML='';var list=document.createElement('div');list.style.cssText='display:flex;flex-direction:column;gap:6px';h.appendChild(list);var done=0;
   function build(){list.innerHTML='';done=0;CHECK8.forEach(function(t,i){var b=document.createElement('button');b.type='button';b.className='btn';b.style.textAlign='left';b.textContent=t;b.addEventListener('click',function(){press(i,b);});list.appendChild(b);});out(h).innerHTML='점검표를 <b>위에서부터</b> 눌러 보세요.';}
-  function press(i,b){var f=+sel.value,at=FAIL8[f];if(i!==done){out(h).innerHTML='순서대로! 먼저 <b>'+CHECK8[done].split(' — ')[0]+'</b>을 보세요. 감정에서 고정값 순서입니다.';return;}
+  function press(i,b){var f=+sel.value,at=FAIL8[f];if(done>=99)return;if(i!==done){out(h).innerHTML='순서대로! 먼저 <b>'+CHECK8[done].split(' — ')[0]+'</b>을 보세요. 감정에서 고정값 순서입니다.';return;}
     if(i<at){b.style.borderColor=C.green;b.style.background='#ecf7ef';b.textContent=CHECK8[i]+' — 통과';done++;out(h).innerHTML=CHECK8[i].split(' — ')[0]+' 통과. 다음 항목으로.';}
     else{b.style.borderColor=C.red;b.style.background='#fdeceb';b.textContent=CHECK8[i]+' — 여기서 걸림';done=99;out(h).innerHTML='<b>'+CHECK8[i].split(' — ')[0]+'</b>에서 처음 걸렸습니다: '+FAILWHY8[f]+' 아래 실패 카드 f'+(f+1)+'에서 고치는 조각을 보세요.';}}
   sel.addEventListener('change',build);build();};
